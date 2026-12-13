@@ -1,1 +1,1 @@
-- Uzun süreli Hotspot kopmalarında STA arayüzünü otomatik sıfırlayıp (enableSTA) yeniden bağlanma eklendi.
+- UDP 6868 keşif portu (GOLF4_DISCOVER -> GOLF4_OK|<IP>|<Build>) eklendi.
