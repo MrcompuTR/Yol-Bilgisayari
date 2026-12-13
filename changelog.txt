@@ -1,0 +1,3 @@
+- TFT ana ekrandaki Hararet ve RPM satırı kaldırıldı, hız göstergesi orijinal konumuna alındı.
+- Online Güncelleme kontrolüne sürüm değişiklik notları (Changelog) eklendi.
+- Geçici dakika tamamlama kodu temizlendi.
