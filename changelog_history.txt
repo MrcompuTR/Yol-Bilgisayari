@@ -1,3 +1,6 @@
+[Build 59] - 2026-12-13 20:22
+- Şehir seçimine göre internetten otomatik LPG fiyatı çekme (akaryakitfiyatlari.tr) eklendi.
+
 [Build 57] - 2026-12-13 20:20
 - LPG tüketim çarpanı +%20 (1.20x) olarak güncellendi.
 

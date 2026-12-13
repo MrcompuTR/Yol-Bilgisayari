@@ -1,1 +1,1 @@
-- LPG tüketim çarpanı +%20 (1.20x) olarak güncellendi.
+- Şehir seçimine göre internetten otomatik LPG fiyatı çekme (akaryakitfiyatlari.tr) eklendi.
