@@ -1,1 +1,1 @@
-- Kontak kapalıyken ADC dip gürültüsünden oluşan 0.6V sapması 0.0V olarak sıfırlandı.
+- Sistem Ayarları ve Araç Ayarları içindeki tüm kaydetme işlemlerinin geldiği sayfada kalması sağlandı (redirectBack).
