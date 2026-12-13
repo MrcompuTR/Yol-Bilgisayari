@@ -1,1 +1,1 @@
-- Güncelleme sayfasına geçmiş sürümlerdeki değişiklikleri gösteren Geçmiş Sürüm Notları (/ota_history) bölümü eklendi.
+- Sürüş Verileri Analizi bölümüne Toplam Hareket Süresi ve Trafik / Rölanti Bekleme Süresi istatistikleri eklendi.
