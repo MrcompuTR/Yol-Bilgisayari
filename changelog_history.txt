@@ -1,3 +1,6 @@
+[Build 55] - 2026-12-13 19:37
+- Mola Hatırlatıcısı bilgi (i) açıklamasından OEM ifadesi kaldırıldı.
+
 [Build 54] - 2026-12-13 19:21
 - Tüm bilgi (i) butonlarındaki eski/eksik açıklamalar (Kadran Hız Eşitleme, K-Line modül listesi, Hotspot Online Güncelleme) güncellendi.
 

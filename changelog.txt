@@ -1,1 +1,1 @@
-- Tüm bilgi (i) butonlarındaki eski/eksik açıklamalar (Kadran Hız Eşitleme, K-Line modül listesi, Hotspot Online Güncelleme) güncellendi.
+- Mola Hatırlatıcısı bilgi (i) açıklamasından OEM ifadesi kaldırıldı.
