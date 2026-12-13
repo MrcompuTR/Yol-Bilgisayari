@@ -1,3 +1,7 @@
+[Build 62] - 2026-12-13 20:57
+- Şehir isimleri baş harfi büyük olacak şekilde düzenlendi, yanına kompakt 🔄 güncelleme ikonu konuldu.
+- Otomatik Fiyat Güncelleme açıkken yakıt tipi/LPG değişiminde anında fiyat güncelleme eklendi.
+
 [Build 61] - 2026-12-13 20:49
 - Otomatik Fiyat Güncelleme tüm yakıt tipleri (Benzin, Dizel, LPG) için aktif hale getirildi ve bilgi (i) butonu eklendi.
 - Şehir API yanıtı alınamazsa ulusal yedek API (ucuzyakitbul.com.tr) ile fiyat çekme eklendi.
