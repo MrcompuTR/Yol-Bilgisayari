@@ -1,1 +1,1 @@
-- UDP 6868 keşif portu (GOLF4_DISCOVER -> GOLF4_OK|<IP>|<Build>) eklendi.
+- Hotspot otomatik yeniden bağlanma işlemi WIFI_AP -> WIFI_AP_STA sıfırlamasıyla güçlendirildi.
