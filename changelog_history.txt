@@ -1,3 +1,6 @@
+[Build 56] - 2026-12-13 20:05
+- Yakıt Fiyatı bölümüne LPG Modu (+%18 tüketim) slide anahtarı ve LPG litre fiyatı alanı eklendi.
+
 [Build 55] - 2026-12-13 19:37
 - Mola Hatırlatıcısı bilgi (i) açıklamasından OEM ifadesi kaldırıldı.
 

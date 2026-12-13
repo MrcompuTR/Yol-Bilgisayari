@@ -1,1 +1,1 @@
-- Mola Hatırlatıcısı bilgi (i) açıklamasından OEM ifadesi kaldırıldı.
+- Yakıt Fiyatı bölümüne LPG Modu (+%18 tüketim) slide anahtarı ve LPG litre fiyatı alanı eklendi.
