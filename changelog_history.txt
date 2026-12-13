@@ -1,3 +1,6 @@
+[Build 52] - 2026-12-13 18:44
+- Görev WDT / çökme kayıtlarına son çalışan modül bilgisi (| Yer: WEB_LOGS / WEB_ROOT / LOOP) eklendi.
+
 [Build 51] - 2026-12-13 18:39
 - Sürüş Verileri Analizi bölümüne Toplam Hareket Süresi ve Trafik / Rölanti Bekleme Süresi istatistikleri eklendi.
 

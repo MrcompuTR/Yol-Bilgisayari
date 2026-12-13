@@ -1,1 +1,1 @@
-- Sürüş Verileri Analizi bölümüne Toplam Hareket Süresi ve Trafik / Rölanti Bekleme Süresi istatistikleri eklendi.
+- Görev WDT / çökme kayıtlarına son çalışan modül bilgisi (| Yer: WEB_LOGS / WEB_ROOT / LOOP) eklendi.
