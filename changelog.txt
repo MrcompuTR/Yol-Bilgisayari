@@ -1,1 +1,1 @@
-- Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde çok daha detaylı ve sade dille güncellendi.
+- Kontak kapalıyken ADC dip gürültüsünden oluşan 0.6V sapması 0.0V olarak sıfırlandı.
