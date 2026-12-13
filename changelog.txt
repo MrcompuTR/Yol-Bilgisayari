@@ -1,1 +1,1 @@
-- Cihaz yeniden başlatıldıktan 5 saniye sonra otomatik olarak ana sayfaya yönlendirme eklendi.
+- TFT ekrandaki kar tanesi (buzlanma) ikonu daha belirgin ve dallı kristal tasarımla yenilendi.
