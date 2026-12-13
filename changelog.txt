@@ -1,1 +1,1 @@
-- Hotspot otomatik yeniden bağlanma işlemi WIFI_AP -> WIFI_AP_STA sıfırlamasıyla güçlendirildi.
+- Sistem Ayarları sayfasına onaylı Cihazı Yeniden Başlat butonu (/reboot_device) eklendi.
