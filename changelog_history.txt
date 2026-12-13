@@ -1,0 +1,17 @@
+[Build 49] - 2026-12-13 18:29
+- Güncelleme sayfasına geçmiş sürümlerdeki değişiklikleri gösteren Geçmiş Sürüm Notları (/ota_history) bölümü eklendi.
+
+[Build 48] - 2026-12-13
+- Günlük kaydında Trafik/Rölanti Bekleme sütununa yüzdeliğin yanına dakika/saat karşılığı (%XX / Y dk) eklendi.
+
+[Build 47] - 2026-12-13
+- Günlük kaydı tablosunda satırın herhangi bir yerine tıklayarak kayıt seçme özelliği eklendi.
+
+[Build 46] - 2026-12-13
+- Sistem Ayarları ve Araç Ayarları içindeki tüm kaydetme işlemlerinin geldiği sayfada kalması sağlandı.
+
+[Build 45] - 2026-12-13
+- Kontak kapalıyken ADC dip gürültüsünden oluşan 0.6V sapması 0.0V olarak sıfırlandı.
+
+[Build 44] - 2026-12-13
+- Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
