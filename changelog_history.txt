@@ -1,3 +1,7 @@
+[Build 65] - 2026-12-13 21:59
+- 81 il listesi Türkçe karakterlerle (İstanbul, Eskişehir, Şanlıurfa vb.) güncellendi.
+- Cihazı Yeniden Başlat kutusundaki başlık kaldırılıp bilgi (i) butonu eklendi.
+
 [Build 64] - 2026-12-13 21:50
 - Geçmiş sürüş kayıtlarının maliyetleri sabit tutuldu; yakıt tipi veya fiyat değişikliği yalnızca yeni kayıtları etkiler.
 
