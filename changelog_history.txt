@@ -1,3 +1,6 @@
+[Build 64] - 2026-12-13 21:50
+- Geçmiş sürüş kayıtlarının maliyetleri sabit tutuldu; yakıt tipi veya fiyat değişikliği yalnızca yeni kayıtları etkiler.
+
 [Build 63] - 2026-12-13 21:05
 - Şehir seçimi yanındaki fiyat güncelleme (↻) butonu sade ve şık tasarımla yenilendi.
 

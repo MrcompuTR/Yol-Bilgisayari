@@ -1,1 +1,1 @@
-- Şehir seçimi yanındaki fiyat güncelleme (↻) butonu sade ve şık tasarımla yenilendi.
+- Geçmiş sürüş kayıtlarının maliyetleri sabit tutuldu; yakıt tipi veya fiyat değişikliği yalnızca yeni kayıtları etkiler.
