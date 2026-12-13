@@ -1,1 +1,2 @@
-- Şehir seçimine göre internetten otomatik LPG fiyatı çekme (akaryakitfiyatlari.tr) eklendi.
+- Yakıt Tipi seçimi (Benzin / Dizel) eklendi; Dizel seçilince LPG gizlenir.
+- LPG otomatik fiyat çekme listesine Türkiye'nin 81 ili eklendi.

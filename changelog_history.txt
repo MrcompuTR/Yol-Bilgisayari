@@ -1,3 +1,7 @@
+[Build 60] - 2026-12-13 20:39
+- Yakıt Tipi seçimi (Benzin / Dizel) eklendi; Dizel seçilince LPG gizlenir.
+- LPG otomatik fiyat çekme listesine Türkiye'nin 81 ili eklendi.
+
 [Build 59] - 2026-12-13 20:22
 - Şehir seçimine göre internetten otomatik LPG fiyatı çekme (akaryakitfiyatlari.tr) eklendi.
 
