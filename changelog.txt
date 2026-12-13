@@ -1,1 +1,1 @@
-- Kullanım Kılavuzu cihazın tüm güncel özelliklerine göre kullanıcı dostu dille baştan yazıldı.
+- Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde çok daha detaylı ve sade dille güncellendi.
