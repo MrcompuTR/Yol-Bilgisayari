@@ -1,1 +1,1 @@
-- Sistem Ayarları ve Araç Ayarları içindeki tüm kaydetme işlemlerinin geldiği sayfada kalması sağlandı (redirectBack).
+- Günlük kaydı tablosunda satırın herhangi bir yerine tıklayarak kayıt seçme özelliği eklendi.
