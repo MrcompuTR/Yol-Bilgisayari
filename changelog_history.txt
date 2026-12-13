@@ -1,3 +1,6 @@
+[Build 53] - 2026-12-13 18:48
+- Park Halinde Min Sıcaklık / Antifriz bilgi (i) açıklaması düzeltildi.
+
 [Build 52] - 2026-12-13 18:44
 - Görev WDT / çökme kayıtlarına son çalışan modül bilgisi (| Yer: WEB_LOGS / WEB_ROOT / LOOP) eklendi.
 

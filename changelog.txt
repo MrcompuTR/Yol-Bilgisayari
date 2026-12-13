@@ -1,1 +1,1 @@
-- Görev WDT / çökme kayıtlarına son çalışan modül bilgisi (| Yer: WEB_LOGS / WEB_ROOT / LOOP) eklendi.
+- Park Halinde Min Sıcaklık / Antifriz bilgi (i) açıklaması düzeltildi.
