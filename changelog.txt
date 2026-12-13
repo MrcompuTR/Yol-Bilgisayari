@@ -1,1 +1,1 @@
-- Yakıt Fiyatı bölümüne LPG Modu (+%18 tüketim) slide anahtarı ve LPG litre fiyatı alanı eklendi.
+- LPG tüketim çarpanı +%20 (1.20x) olarak güncellendi.
