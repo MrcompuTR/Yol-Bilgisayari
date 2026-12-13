@@ -1,1 +1,1 @@
-- Günlük kaydı tablosunda satırın herhangi bir yerine tıklayarak kayıt seçme özelliği eklendi.
+- Günlük kaydında Trafik/Rölanti Bekleme sütununa yüzdeliğin yanına dakika/saat karşılığı (%XX / Y dk) eklendi.
