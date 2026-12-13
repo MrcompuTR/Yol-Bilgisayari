@@ -1,3 +1,6 @@
+[Build 54] - 2026-12-13 19:21
+- Tüm bilgi (i) butonlarındaki eski/eksik açıklamalar (Kadran Hız Eşitleme, K-Line modül listesi, Hotspot Online Güncelleme) güncellendi.
+
 [Build 53] - 2026-12-13 18:48
 - Park Halinde Min Sıcaklık / Antifriz bilgi (i) açıklaması düzeltildi.
 

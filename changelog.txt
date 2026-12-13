@@ -1,1 +1,1 @@
-- Park Halinde Min Sıcaklık / Antifriz bilgi (i) açıklaması düzeltildi.
+- Tüm bilgi (i) butonlarındaki eski/eksik açıklamalar (Kadran Hız Eşitleme, K-Line modül listesi, Hotspot Online Güncelleme) güncellendi.
