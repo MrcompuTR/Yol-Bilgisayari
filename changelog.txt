@@ -1,2 +1,2 @@
-- Yakıt Tipi seçimi (Benzin / Dizel) eklendi; Dizel seçilince LPG gizlenir.
-- LPG otomatik fiyat çekme listesine Türkiye'nin 81 ili eklendi.
+- Otomatik Fiyat Güncelleme tüm yakıt tipleri (Benzin, Dizel, LPG) için aktif hale getirildi ve bilgi (i) butonu eklendi.
+- Şehir API yanıtı alınamazsa ulusal yedek API (ucuzyakitbul.com.tr) ile fiyat çekme eklendi.
