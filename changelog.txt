@@ -1,2 +1,1 @@
-- Şehir isimleri baş harfi büyük olacak şekilde düzenlendi, yanına kompakt 🔄 güncelleme ikonu konuldu.
-- Otomatik Fiyat Güncelleme açıkken yakıt tipi/LPG değişiminde anında fiyat güncelleme eklendi.
+- Şehir seçimi yanındaki fiyat güncelleme (↻) butonu sade ve şık tasarımla yenilendi.
