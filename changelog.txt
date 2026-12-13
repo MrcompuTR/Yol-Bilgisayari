@@ -1,1 +1,1 @@
-- Sistem Ayarları sayfasına onaylı Cihazı Yeniden Başlat butonu (/reboot_device) eklendi.
+- Cihaz yeniden başlatıldıktan 5 saniye sonra otomatik olarak ana sayfaya yönlendirme eklendi.
