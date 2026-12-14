@@ -1,1 +1,1 @@
-- Yakıt Fiyatı bölümünde LPG Modu ile Otomatik Fiyat Güncelleme alanlarının sırası değiştirildi.
+- Yakıt fiyatı güncelleme penceresinde tüm yakıtlar (Benzin, Dizel, LPG) sırayla gösterilecek şekilde düzenlendi.

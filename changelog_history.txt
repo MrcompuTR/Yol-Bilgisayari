@@ -1,3 +1,6 @@
+[Build 69] - 2026-12-14 07:42
+- Yakıt fiyatı güncelleme penceresinde tüm yakıtlar (Benzin, Dizel, LPG) sırayla gösterilecek şekilde düzenlendi.
+
 [Build 68] - 2026-12-14 07:32
 - Yakıt Fiyatı bölümünde LPG Modu ile Otomatik Fiyat Güncelleme alanlarının sırası değiştirildi.
 
