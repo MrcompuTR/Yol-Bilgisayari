@@ -1,3 +1,6 @@
+[Build 90] - 2026-12-14 12:17
+- Sistem/Sürüş bilgileri ekranından çift dokunmayla ana menüye dönüş sesi, keskin çift bip (2200 Hz) yerine yumuşak tek vazgeçme/geri dönüş tonuna (1100 Hz, 75 ms) uyarlandı.
+
 [Build 89] - 2026-12-14 10:54
 - Hotspot yeniden bağlanma döngüsü Build 83 yapısına (WL_IDLE_STATUS korumalı 15 sn döngü + WiFi.persistent(false) + WiFi.begin) geri döndürüldü.
 
