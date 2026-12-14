@@ -1,1 +1,1 @@
-- Arka planda sürekli hararet takibi eklendi: motor suyu sıcaklığı 100°C üzerine çıktığında ekranda 5 saniyelik "Yüksek Sıcaklık: XX°C" uyarısı ve sesli alarm verir.
+- K-Line DTC tarama menüsünde Airbag (0x15) seçildiğinde 2000-2001 Golf 4/Bora/Passat (6Q0 909 605 A / 1C0 909 605 A) 65535 kilitlenme riski için görsel uyarı ve onay penceresi eklendi.
