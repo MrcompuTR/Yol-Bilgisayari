@@ -1,1 +1,1 @@
-- Otomatik Fiyat Güncelleme kapatıldığında şehir seçimi ve yenileme (↻) butonu gizlenecek şekilde düzenlendi.
+- Hotspot uzun süreli kopmalarda eski kanal/BSSID önbelleğini temizleyerek (WiFi.disconnect(true)) otomatik yeniden bağlanma eklendi.
