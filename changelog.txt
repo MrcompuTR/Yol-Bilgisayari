@@ -1,1 +1,1 @@
-- Hotspot bağlantı hatası için 802.11 kesilme sebep kodunun (Sebep: Y) Sistem Ayarları ekranında görünmesi sağlandı.
+- Hotspot yeniden bağlanma döngüsünde devam eden bağlantı (WL_IDLE_STATUS) kesilmeyecek şekilde koruma ve WiFi.setAutoReconnect(true) eklendi.
