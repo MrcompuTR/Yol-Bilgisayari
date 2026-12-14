@@ -1,3 +1,6 @@
+[Build 70] - 2026-12-14 07:51
+- Hotspot yeniden bağlanma döngüsü WiFi.disconnect(true) yerine WiFi.setAutoReconnect(true) + WiFi.reconnect() ile düzeltildi.
+
 [Build 69] - 2026-12-14 07:42
 - Yakıt fiyatı güncelleme penceresinde tüm yakıtlar (Benzin, Dizel, LPG) sırayla gösterilecek şekilde düzenlendi.
 

@@ -1,1 +1,1 @@
-- Yakıt fiyatı güncelleme penceresinde tüm yakıtlar (Benzin, Dizel, LPG) sırayla gösterilecek şekilde düzenlendi.
+- Hotspot yeniden bağlanma döngüsü WiFi.disconnect(true) yerine WiFi.setAutoReconnect(true) + WiFi.reconnect() ile düzeltildi.
