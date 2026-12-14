@@ -1,3 +1,6 @@
+[Build 80] - 2026-12-14 09:27
+- Hotspot yeniden bağlanma döngüsü, manuel kaydet butonu (/set_sta_wifi) ile birebir aynı olacak şekilde sadeleştirildi (WiFi.persistent(false) + WiFi.mode(WIFI_AP_STA) + WiFi.begin).
+
 [Build 79] - 2026-12-14 09:13
 - Hotspot yeniden bağlanma döngüsünde STA arayüzünü tamamen sıfırlamak için WIFI_AP -> WIFI_AP_STA geçişi eklendi.
 
