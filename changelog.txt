@@ -1,1 +1,1 @@
-- Hotspot yeniden bağlanma döngüsünde WL_CONNECT_FAILED (Kod 4) hatasını aşmak için eski BSSID/kanal önbelleğini temizleyen WiFi.disconnect(true) sıfırlaması eklendi.
+- Hotspot yeniden bağlanma döngüsünde STA arayüzünü tamamen sıfırlamak için WIFI_AP -> WIFI_AP_STA geçişi eklendi.
