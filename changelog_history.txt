@@ -1,3 +1,6 @@
+[Build 75] - 2026-12-14 08:30
+- Hotspot otomatik yeniden bağlanma başarısız olduğunda WiFi durum/hata kodunun günlük kaydına ([OLAY]) eklenmesi sağlandı.
+
 [Build 74] - 2026-12-14 08:23
 - Hotspot yeniden bağlanmada takılı kalan STA durumunu sıfırlamak için WiFi.disconnect(false) + delay(50) eklendi.
 
