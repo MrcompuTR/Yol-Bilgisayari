@@ -1,1 +1,1 @@
-- Hotspot uzun süreli kopmalarda eski kanal/BSSID önbelleğini temizleyerek (WiFi.disconnect(true)) otomatik yeniden bağlanma eklendi.
+- Yakıt Fiyatı bölümünde LPG Modu ile Otomatik Fiyat Güncelleme alanlarının sırası değiştirildi.
