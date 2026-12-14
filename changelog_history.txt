@@ -1,3 +1,6 @@
+[Build 86] - 2026-12-14 10:37
+- Hotspot yeniden bağlanma döngüsünde asenkron ağ taraması (scanNetworks) ile telefonun güncel kanal ve BSSID bilgisi alınarak doğrudan bağlanma (WiFi.begin with channel/BSSID) eklendi.
+
 [Build 85] - 2026-12-14 10:19
 - Hotspot yeniden bağlanma döngüsünün Kod 0 (WL_IDLE_STATUS) durumunda takılı kalmaması için 20 saniyelik zaman aşımı koruması güncellendi.
 
