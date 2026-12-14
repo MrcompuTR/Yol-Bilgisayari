@@ -1,3 +1,7 @@
+[Build 76] - 2026-12-14 08:44
+- Açılışta saat dilimi (UTC+3 / TRT-3) tanımlanarak günlük kayıtlarındaki 3 saatlik zaman farkı giderildi.
+- Görev WDT (Watchdog) başlatması açılış (BOOT) aşamasında tetiklenmeyecek şekilde düzenlendi.
+
 [Build 75] - 2026-12-14 08:30
 - Hotspot otomatik yeniden bağlanma başarısız olduğunda WiFi durum/hata kodunun günlük kaydına ([OLAY]) eklenmesi sağlandı.
 
