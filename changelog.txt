@@ -1,1 +1,1 @@
-- Hotspot yeniden bağlanma döngüsü, manuel kaydet butonu (/set_sta_wifi) ile birebir aynı olacak şekilde sadeleştirildi (WiFi.persistent(false) + WiFi.mode(WIFI_AP_STA) + WiFi.begin).
+- Hotspot bağlantı hatası için 802.11 kesilme sebep kodunun (Sebep: Y) Sistem Ayarları ekranında görünmesi sağlandı.
