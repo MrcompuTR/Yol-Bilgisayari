@@ -1,1 +1,1 @@
-- Hotspot yeniden bağlanma döngüsünde asenkron ağ taraması (scanNetworks) ile telefonun güncel kanal ve BSSID bilgisi alınarak doğrudan bağlanma (WiFi.begin with channel/BSSID) eklendi.
+- Hotspot bağlantısı Kod 4 (WL_CONNECT_FAILED) hatasında kaldığında ve cihazın kendi Wi-Fi ağına bağlı istemci yoksa (softAPgetStationNum == 0), cihazı yeniden başlatmadan sadece Wi-Fi sürücüsünü (WIFI_OFF -> startWifi) sıfırlama eklendi.
