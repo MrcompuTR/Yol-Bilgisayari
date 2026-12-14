@@ -1,1 +1,1 @@
-- Uzun süre kopuk kaldıktan sonra oluşan Kod 4 / Sebep 202 (AUTH_FAIL) hatası için WL_IDLE_STATUS korumalı döngüye WiFi.disconnect(false) eklendi.
+- Hotspot yeniden bağlanma döngüsünün Kod 0 (WL_IDLE_STATUS) durumunda takılı kalmaması için 20 saniyelik zaman aşımı koruması güncellendi.
