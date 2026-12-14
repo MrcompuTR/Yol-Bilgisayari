@@ -1,3 +1,6 @@
+[Build 71] - 2026-12-14 07:53
+- Hotspot yeniden bağlanma deneme aralığı 60 saniyeden 15 saniyeye düşürüldü.
+
 [Build 70] - 2026-12-14 07:51
 - Hotspot yeniden bağlanma döngüsü WiFi.disconnect(true) yerine WiFi.setAutoReconnect(true) + WiFi.reconnect() ile düzeltildi.
 

@@ -1,1 +1,1 @@
-- Hotspot yeniden bağlanma döngüsü WiFi.disconnect(true) yerine WiFi.setAutoReconnect(true) + WiFi.reconnect() ile düzeltildi.
+- Hotspot yeniden bağlanma deneme aralığı 60 saniyeden 15 saniyeye düşürüldü.
