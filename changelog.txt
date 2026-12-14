@@ -1,1 +1,1 @@
-- Hotspot yeniden bağlanma deneme aralığı 60 saniyeden 15 saniyeye düşürüldü.
+- Hotspot yeniden bağlanma döngüsü /set_sta_wifi kaydet butonuyla birebir aynı (WiFi.mode(WIFI_AP_STA) + WiFi.begin) olacak şekilde güncellendi.
