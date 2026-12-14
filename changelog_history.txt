@@ -1,3 +1,6 @@
+[Build 77] - 2026-12-14 09:04
+- Sistem Ayarları -> Hotspot bölümünde anlık WiFi durum kodunun (Kod: X) görünmesi sağlandı.
+
 [Build 76] - 2026-12-14 08:44
 - Açılışta saat dilimi (UTC+3 / TRT-3) tanımlanarak günlük kayıtlarındaki 3 saatlik zaman farkı giderildi.
 - Görev WDT (Watchdog) başlatması açılış (BOOT) aşamasında tetiklenmeyecek şekilde düzenlendi.
