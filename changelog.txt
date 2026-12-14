@@ -1,1 +1,1 @@
-- Sistem Ayarları -> Hotspot bölümünde anlık WiFi durum kodunun (Kod: X) görünmesi sağlandı.
+- Hotspot yeniden bağlanma döngüsünde WL_CONNECT_FAILED (Kod 4) hatasını aşmak için eski BSSID/kanal önbelleğini temizleyen WiFi.disconnect(true) sıfırlaması eklendi.

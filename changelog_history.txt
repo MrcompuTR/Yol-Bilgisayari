@@ -1,3 +1,6 @@
+[Build 78] - 2026-12-14 09:07
+- Hotspot yeniden bağlanma döngüsünde WL_CONNECT_FAILED (Kod 4) hatasını aşmak için eski BSSID/kanal önbelleğini temizleyen WiFi.disconnect(true) sıfırlaması eklendi.
+
 [Build 77] - 2026-12-14 09:04
 - Sistem Ayarları -> Hotspot bölümünde anlık WiFi durum kodunun (Kod: X) görünmesi sağlandı.
 
