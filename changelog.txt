@@ -1,1 +1,1 @@
-- Ortalama yakıt tüketimi (klineAvgFuel) üst sınırı 30.0 L/100km olarak güncellendi.
+- Arka planda sürekli hararet takibi eklendi: motor suyu sıcaklığı 100°C üzerine çıktığında ekranda 5 saniyelik "Yüksek Sıcaklık: XX°C" uyarısı ve sesli alarm verir.
