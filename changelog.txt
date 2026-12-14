@@ -1,1 +1,1 @@
-- Hotspot yeniden bağlanma döngüsünde devam eden bağlantı (WL_IDLE_STATUS) kesilmeyecek şekilde koruma ve WiFi.setAutoReconnect(true) eklendi.
+- Uzun süre kopuk kaldıktan sonra oluşan Kod 4 / Sebep 202 (AUTH_FAIL) hatası için WL_IDLE_STATUS korumalı döngüye WiFi.disconnect(false) eklendi.
