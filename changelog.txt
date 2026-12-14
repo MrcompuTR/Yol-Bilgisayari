@@ -1,2 +1,1 @@
-- 81 il listesi Türkçe karakterlerle (İstanbul, Eskişehir, Şanlıurfa vb.) güncellendi.
-- Cihazı Yeniden Başlat kutusundaki başlık kaldırılıp bilgi (i) butonu eklendi.
+- Otomatik Fiyat Güncelleme kapatıldığında şehir seçimi ve yenileme (↻) butonu gizlenecek şekilde düzenlendi.
