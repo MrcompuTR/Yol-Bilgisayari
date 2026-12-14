@@ -1,3 +1,6 @@
+[Build 91] - 2026-12-14 15:42
+- Ortalama yakıt tüketimi (klineAvgFuel) hesabında çok kısa mesafelerde (50 m) rölanti yakıtı nedeniyle oluşan yüksek değer hatası (420 L/100km vb.) için minimum mesafe eşiği 0.5 km'ye çıkarıldı ve üst sınır 99.9 L/100km ile sınırlandı.
+
 [Build 90] - 2026-12-14 12:17
 - Sistem/Sürüş bilgileri ekranından çift dokunmayla ana menüye dönüş sesi, keskin çift bip (2200 Hz) yerine yumuşak tek vazgeçme/geri dönüş tonuna (1100 Hz, 75 ms) uyarlandı.
 
