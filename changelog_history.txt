@@ -1,3 +1,6 @@
+[Build 73] - 2026-12-14 08:16
+- Hotspot bağlantısında modem uyku modunu kapatan WiFi.setSleep(false) eklendi.
+
 [Build 72] - 2026-12-14 08:05
 - Hotspot yeniden bağlanma döngüsü /set_sta_wifi kaydet butonuyla birebir aynı (WiFi.mode(WIFI_AP_STA) + WiFi.begin) olacak şekilde güncellendi.
 

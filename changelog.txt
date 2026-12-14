@@ -1,1 +1,1 @@
-- Hotspot yeniden bağlanma döngüsü /set_sta_wifi kaydet butonuyla birebir aynı (WiFi.mode(WIFI_AP_STA) + WiFi.begin) olacak şekilde güncellendi.
+- Hotspot bağlantısında modem uyku modunu kapatan WiFi.setSleep(false) eklendi.
