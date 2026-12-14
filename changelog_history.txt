@@ -1,3 +1,6 @@
+[Build 74] - 2026-12-14 08:23
+- Hotspot yeniden bağlanmada takılı kalan STA durumunu sıfırlamak için WiFi.disconnect(false) + delay(50) eklendi.
+
 [Build 73] - 2026-12-14 08:16
 - Hotspot bağlantısında modem uyku modunu kapatan WiFi.setSleep(false) eklendi.
 

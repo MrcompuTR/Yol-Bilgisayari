@@ -1,1 +1,1 @@
-- Hotspot bağlantısında modem uyku modunu kapatan WiFi.setSleep(false) eklendi.
+- Hotspot yeniden bağlanmada takılı kalan STA durumunu sıfırlamak için WiFi.disconnect(false) + delay(50) eklendi.
