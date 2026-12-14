@@ -1,1 +1,1 @@
-- Hotspot bağlantısı Kod 4 (WL_CONNECT_FAILED) hatasında kaldığında ve cihazın kendi Wi-Fi ağına bağlı istemci yoksa (softAPgetStationNum == 0), cihazı yeniden başlatmadan sadece Wi-Fi sürücüsünü (WIFI_OFF -> startWifi) sıfırlama eklendi.
+- Hotspot yeniden bağlanma döngüsü Build 83 yapısına (WL_IDLE_STATUS korumalı 15 sn döngü + WiFi.persistent(false) + WiFi.begin) geri döndürüldü.
