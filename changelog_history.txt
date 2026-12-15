@@ -1,3 +1,7 @@
+[Build 98] - 2026-12-15 16:08
+- K-Line bağlantı testinde 0x55 bekleme süresi 600 ms'den 1000 ms'ye çıkarıldı (0x17 Kadran uyumu için).
+- Hararet 100°C üzerine çıktığında 7.5 saniyelik tam ekran yanıp sönen kırmızı/siyah "MOTOR SOGUTMA SUYU YUKSEK!" ve büyük °C uyarısı + sesli alarm eklendi.
+
 [Build 97] - 2026-12-15 14:48
 - K-Line enjektör akış katsayısı 0.00040f'ten 0.00053f'e yükseltilerek uzun yol ortalama tüketiminin ~6.0-6.5 L/100km seviyesine oturması sağlandı.
 
