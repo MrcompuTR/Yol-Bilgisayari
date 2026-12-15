@@ -1,2 +1,2 @@
-- K-Line bağlantı testinde 0x55 bekleme süresi 600 ms'den 1000 ms'ye çıkarıldı (0x17 Kadran uyumu için).
-- Hararet 100°C üzerine çıktığında 7.5 saniyelik tam ekran yanıp sönen kırmızı/siyah "MOTOR SOGUTMA SUYU YUKSEK!" ve büyük °C uyarısı + sesli alarm eklendi.
+- K-Line 5-baud init öncesi bekleme süresi 1200 ms'den 2200 ms'ye çıkarıldı (önceki ECU oturumunun tamamen kapanması için).
+- Tam ekran hararet uyarısı metni "HARARET YUKSEK!" olarak kısaltıldı.
