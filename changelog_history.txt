@@ -1,3 +1,6 @@
+[Build 100] - 2026-12-15 16:22
+- K-Line 5-baud uyandırma sinyaline KW1281 standardı olan 7-bit + Tek Eşlik (ODD parity) biti eklendi (0x17 Kadran ve 0x03 ABS modüllerinin yanıt vermemesi çözüldü).
+
 [Build 99] - 2026-12-15 16:14
 - K-Line 5-baud init öncesi bekleme süresi 1200 ms'den 2200 ms'ye çıkarıldı (önceki ECU oturumunun tamamen kapanması için).
 - Tam ekran hararet uyarısı metni "HARARET YUKSEK!" olarak kısaltıldı.
