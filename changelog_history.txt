@@ -1,3 +1,6 @@
+[Build 1] - 2026-12-15 16:38
+- Sürüm numarası v1.1 Build 1 olarak güncellendi; Build 99 sonrası otomatik yeni sürüme geçme kuralı eklendi.
+
 [Build 101] - 2026-12-15 16:36
 - K-Line 5-baud init stop biti sonrası UART açılış beklemesi 200 ms'den 150 ms'ye düşürüldü (0x17 Kadran W1 zamanlaması için).
 - Web üzerinden OTA güncelleme yapılırken Content-Length okunamadığında TFT ekranının %0'da kalması sorunu giderildi.
