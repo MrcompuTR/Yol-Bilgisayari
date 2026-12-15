@@ -1,3 +1,6 @@
+[Build 95] - 2026-12-15 13:05
+- Cihaz TFT ekranındaki ortalama yakıt tüketimi (avgS) hesabında da minimum mesafe eşiği 0.5 km'ye çıkarıldı ve üst sınır 30.0 L/100km ile sınırlandı.
+
 [Build 94] - 2026-12-14 18:22
 - K-Line DTC tarama menüsünde Airbag (0x15) seçildiğinde 2000-2001 Golf 4/Bora/Passat (6Q0 909 605 A / 1C0 909 605 A) 65535 kilitlenme riski için görsel uyarı ve onay penceresi eklendi.
 
