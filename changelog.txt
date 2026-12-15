@@ -1,1 +1,1 @@
-- K-Line yakıt tüketimi hesabında enjektör ölü süresi (deadTimeMs) 0.65 ms'den 0.35 ms'ye çekilerek gerçek tüketime yaklaştırıldı.
+- K-Line enjektör akış katsayısı 0.00040f'ten 0.00053f'e yükseltilerek uzun yol ortalama tüketiminin ~6.0-6.5 L/100km seviyesine oturması sağlandı.
