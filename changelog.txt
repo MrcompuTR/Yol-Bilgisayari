@@ -1,1 +1,1 @@
-- Web ana ekranında saat/tarih (SS:DD / GG Ay Gün) sol üst köşeye, Dış Sıcaklık ve Akü Voltajı sağ üst köşeye alındı; Hararet/RPM satırının alt boşluğu artırıldı.
+- Web ana ekranında saatin ":" işareti saniyede bir yanıp sönecek şekilde ayarlandı, köşe yazıları büyütüldü ve Hararet/RPM alt boşluğu 34px'e çıkarıldı.
