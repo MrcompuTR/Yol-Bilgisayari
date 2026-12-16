@@ -1,1 +1,1 @@
-- Günlük kaydı tarih/saat görünümü "SS:DD GG.AA.YYYY" (ör. 14:20 19.12.2026) formatına çevrildi ve eksik dakika rakamı düzeltildi.
+- Günlük kaydında Başlangıç ve Bitiş sütunlarındaki 1905 tarih hatası ve eksik dakika rakamı (10:2 -> 10:02) düzeltildi; her iki sütun da "SS:DD GG.AA.YYYY" formatına çevrildi.
