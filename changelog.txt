@@ -1,1 +1,1 @@
-- Günlük kaydında Başlangıç ve Bitiş sütunlarındaki 1905 tarih hatası ve eksik dakika rakamı (10:2 -> 10:02) düzeltildi; her iki sütun da "SS:DD GG.AA.YYYY" formatına çevrildi.
+- Web ana ekranındaki "Anlık Göstergeler" başlığı ve i butonu kaldırıldı; sol üst köşeye ikonlu Dış Sıcaklık ve Akü Voltajı, sağ üst köşeye cihazın tarih/saat bilgisi yerleştirildi.
