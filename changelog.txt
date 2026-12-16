@@ -1,1 +1,1 @@
-- Sürüm numarası v1.1 Build 1 olarak güncellendi; Build 99 sonrası otomatik yeni sürüme geçme kuralı eklendi.
+- Günlük kaydı tarih/saat görünümü "SS:DD GG.AA.YYYY" (ör. 14:20 19.12.2026) formatına çevrildi ve eksik dakika rakamı düzeltildi.
