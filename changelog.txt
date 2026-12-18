@@ -1,1 +1,2 @@
-- Web ana ekranında saatin ":" işareti saniyede bir yanıp sönecek şekilde ayarlandı, köşe yazıları büyütüldü ve Hararet/RPM alt boşluğu 34px'e çıkarıldı.
+- 2 saatlik mola hatırlatıcısı 5 saniyelik ekran bildirimi ve 3 tekrarlı (1600 Hz, 200 ms) belirgin sesli uyarıya yükseltildi.
+- Araç Ayarları -> Mola Hatırlatıcısı altına Frekans, Süre, Tekrar ayarlı "Mola Uyarısını Test Et" bölümü eklendi.
