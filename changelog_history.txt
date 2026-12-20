@@ -1,3 +1,6 @@
+[Build 15] - 2026-12-20 16:43
+- Güç menüsündeki "Cihazı Kapat" ve "Yeniden Başlat" butonlarına net SVG güç ve yenileme simgeleri eklendi.
+
 [Build 14] - 2026-12-20 16:20
 - Ana ekrandaki tekrarlanan Güç butonları temizlendi; sağ üst köşeye tek bir yuvarlak Windows tarzı SVG Güç ikonu eklendi.
 

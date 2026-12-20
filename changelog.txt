@@ -1,1 +1,1 @@
-- Ana ekrandaki tekrarlanan Güç butonları temizlendi; sağ üst köşeye tek bir yuvarlak Windows tarzı SVG Güç ikonu eklendi.
+- Güç menüsündeki "Cihazı Kapat" ve "Yeniden Başlat" butonlarına net SVG güç ve yenileme simgeleri eklendi.
