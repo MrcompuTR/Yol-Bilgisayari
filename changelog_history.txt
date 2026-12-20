@@ -1,3 +1,8 @@
+[Build 12] - 2026-12-20 12:36
+- Günlüğü Temizle butonuna tarayıcıdan sesli uyarı (dit-dat) ve 2 aşamalı onay penceresi eklendi.
+- Silinen sürüş günlüğü için 24 saatlik Çöp Kutusu (/surus_log_trash.csv) ve "Son Silinen Günlüğü Geri Yükle" butonu eklendi.
+- Araç Ayarları -> Otomatik Gece Parlaklığı (19:00-07:00) için EEPROM kayıtlı aç/kapa anahtarı, i butonu açıklaması ve saat yokken otomatik devre dışı kalma özelliği eklendi.
+
 [Build 11] - 2026-12-20 12:32
 - Otomatik Gece/Gündüz ekran parlaklığı eklendi (19:00-07:00 arası ekran parlaklığı otomatik %25'e düşer, gündüz kayıtlı ayara döner).
 - Günlük kaydı analizine Son 7 Gün / 30 Gün tahmini yakıt harcaması (TL) eklendi.
