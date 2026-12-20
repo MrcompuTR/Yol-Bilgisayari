@@ -1,1 +1,3 @@
-- GitHub kullanıcı adı muratbey68 -> MrcompuTR olarak güncellendi (OTA ve sürüm geçmişi bağlantıları).
+- Otomatik Gece/Gündüz ekran parlaklığı eklendi (19:00-07:00 arası ekran parlaklığı otomatik %25'e düşer, gündüz kayıtlı ayara döner).
+- Günlük kaydı analizine Son 7 Gün / 30 Gün tahmini yakıt harcaması (TL) eklendi.
+- Ortalama marş voltajının yanına Akü Sağlığı göstergesi (İyi / Zayıflıyor / Riskli) eklendi.
