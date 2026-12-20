@@ -1,2 +1,1 @@
-- Sistem Ayarları'ndaki Yeniden Başlat butonu kaldırıldı.
-- Ana ekranın sağ üst köşesine Windows tarzı Güç (⏻) menüsü eklendi: Cihazı Kapat (tam kapanma/derin uyku), Yeniden Başlat ve Uyku Modu seçenekleri detaylı açıklamalı onay penceresiyle sunuldu.
+- Ana ekrandaki tekrarlanan Güç butonları temizlendi; sağ üst köşeye tek bir yuvarlak Windows tarzı SVG Güç ikonu eklendi.
