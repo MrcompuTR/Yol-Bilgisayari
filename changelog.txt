@@ -1,1 +1,1 @@
-- "Son Silinen Günlüğü Geri Yükle" butonundaki (24 Saat) ibaresi kaldırıldı ve geri yükleme öncesi onay penceresi eklendi.
+- 0-100 Km/h Rekoru sıfırlama bölümü Araç Ayarları sayfasının en altına taşındı.
