@@ -1,2 +1,1 @@
-- Günlüğü Temizle 2 aşamalı onayı modern modal (openConfirm) tasarımına geçirildi.
-- Sürüş Günlüğü tablosunun üzerine bağımsız seçilebilen "Sürüş Kayıtları" (varsayılan açık) ve "Olay Kayıtları" filtre butonları eklendi.
+- "Son Silinen Günlüğü Geri Yükle" butonundaki (24 Saat) ibaresi kaldırıldı ve geri yükleme öncesi onay penceresi eklendi.
