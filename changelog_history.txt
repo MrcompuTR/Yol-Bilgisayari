@@ -1,3 +1,6 @@
+[Build 20] - 2026-12-21 02:15
+- Güç menüsündeki butonların aralarındaki boşluklar eşitlendi, ikonlar solda tek hizaya alındı ve Uyku Modu ikonu SVG ile eşitlendi.
+
 [Build 19] - 2026-12-21 02:13
 - Periyodik bakım tarih alanındaki takvim ikonu beyaz renge (filter: invert(1)) çevrildi.
 - Ana sayfadaki yuvarlak Güç (⏻) butonu üst başlık barının (header) sol köşesine taşındı.
