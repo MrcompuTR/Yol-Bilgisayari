@@ -1,2 +1,1 @@
-- Mola hatırlatıcısı sesi daha yumuşak ve rahatsız etmeyen tona (950 Hz, 120 ms, 2 tekrar) çekildi.
-- Hem test sırasında hem de 2 saatlik gerçek mola uyarısında TFT ekrana büyük kahve fincanı çizimi ve "MOLA ZAMANI!" görseli eklendi.
+- GitHub kullanıcı adı muratbey68 -> MrcompuTR olarak güncellendi (OTA ve sürüm geçmişi bağlantıları).
