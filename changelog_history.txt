@@ -1,3 +1,7 @@
+[Build 16] - 2026-12-21 01:09
+- Günlüğü Temizle 2 aşamalı onayı modern modal (openConfirm) tasarımına geçirildi.
+- Sürüş Günlüğü tablosunun üzerine bağımsız seçilebilen "Sürüş Kayıtları" (varsayılan açık) ve "Olay Kayıtları" filtre butonları eklendi.
+
 [Build 15] - 2026-12-20 16:43
 - Güç menüsündeki "Cihazı Kapat" ve "Yeniden Başlat" butonlarına net SVG güç ve yenileme simgeleri eklendi.
 
