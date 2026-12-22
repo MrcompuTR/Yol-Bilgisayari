@@ -1,1 +1,1 @@
-- Güç menüsündeki butonların aralarındaki boşluklar eşitlendi, ikonlar solda tek hizaya alındı ve Uyku Modu ikonu SVG ile eşitlendi.
+- Motor ECU (0x01) Grup 004 üzerinden dijital akü/sistem voltajı (klineVoltage) okunması eklendi.
