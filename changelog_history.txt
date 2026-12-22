@@ -1,3 +1,6 @@
+[Build 28] - 2026-12-22 09:07
+- K-Line Grup 004 voltajı gelmezse veya 0 okunursa GPIO 34 analog voltaj ölçümünün yedek olarak devreye girmesi sağlandı.
+
 [Build 27] - 2026-12-22 09:06
 - Mola hatırlatıcısı ekranı (showBreakReminderScreen) açıkken buzzer zamanlayıcısının (updateBuzzerPattern) çalışmaması nedeniyle oluşan 4 saniyelik kesintisiz ses hatası giderildi; artık ayarlanan aralıklı yumuşak bip çalar.
 
