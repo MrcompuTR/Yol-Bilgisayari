@@ -1,3 +1,6 @@
+[Build 27] - 2026-12-22 09:06
+- Mola hatırlatıcısı ekranı (showBreakReminderScreen) açıkken buzzer zamanlayıcısının (updateBuzzerPattern) çalışmaması nedeniyle oluşan 4 saniyelik kesintisiz ses hatası giderildi; artık ayarlanan aralıklı yumuşak bip çalar.
+
 [Build 25] - 2026-12-22 09:03
 - K-Line Grup 004 voltaj okumasının ilk döngüde hemen başlaması ve alternatif hücre formatını da çözmesi sağlandı.
 
