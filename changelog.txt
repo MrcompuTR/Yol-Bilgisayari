@@ -1,1 +1,1 @@
-- Voltaj ölçümü tamamen K-Line (Motor ECU Grup 004) üzerine taşındı; GPIO 34 analog pini tamamen boşa çıkarıldı.
+- K-Line Grup 004 voltaj okumasının ilk döngüde hemen başlaması ve alternatif hücre formatını da çözmesi sağlandı.

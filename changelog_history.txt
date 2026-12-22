@@ -1,3 +1,6 @@
+[Build 25] - 2026-12-22 09:03
+- K-Line Grup 004 voltaj okumasının ilk döngüde hemen başlaması ve alternatif hücre formatını da çözmesi sağlandı.
+
 [Build 24] - 2026-12-22 08:46
 - Voltaj ölçümü tamamen K-Line (Motor ECU Grup 004) üzerine taşındı; GPIO 34 analog pini tamamen boşa çıkarıldı.
 
