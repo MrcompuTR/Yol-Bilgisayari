@@ -1,3 +1,6 @@
+[Build 30] - 2026-12-23 00:29
+- K-Line Grup 004 üzerinden voltaj okuma özelliği tamamen kaldırıldı; voltaj ölçümü yalnızca GPIO 34 üzerinden devam eder.
+
 [Build 29] - 2026-12-22 09:09
 - Araç Ayarları sayfasındaki Voltaj Kalibrasyonu alanı geri eklendi.
 
