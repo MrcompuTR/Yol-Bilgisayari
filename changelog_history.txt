@@ -1,3 +1,6 @@
+[Build 29] - 2026-12-22 09:09
+- Araç Ayarları sayfasındaki Voltaj Kalibrasyonu alanı geri eklendi.
+
 [Build 28] - 2026-12-22 09:07
 - K-Line Grup 004 voltajı gelmezse veya 0 okunursa GPIO 34 analog voltaj ölçümünün yedek olarak devreye girmesi sağlandı.
 

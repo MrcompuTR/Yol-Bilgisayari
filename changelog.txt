@@ -1,1 +1,1 @@
-- K-Line Grup 004 voltajı gelmezse veya 0 okunursa GPIO 34 analog voltaj ölçümünün yedek olarak devreye girmesi sağlandı.
+- Araç Ayarları sayfasındaki Voltaj Kalibrasyonu alanı geri eklendi.
