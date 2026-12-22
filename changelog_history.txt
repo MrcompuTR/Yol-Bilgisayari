@@ -1,3 +1,6 @@
+[Build 23] - 2026-12-22 08:43
+- Akü voltajı ölçümü analog GPIO 34 yerine 5 döngüde bir K-Line (Motor ECU Grup 004) üzerinden dijital olarak okunacak şekilde değiştirildi; Araç Ayarları'ndaki Voltaj Kalibrasyonu kaldırıldı.
+
 [Build 22] - 2026-12-22 08:36
 - Motor ECU (0x01) Grup 004 üzerinden dijital akü/sistem voltajı (klineVoltage) okunması eklendi.
 
