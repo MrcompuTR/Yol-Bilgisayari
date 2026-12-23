@@ -1,3 +1,6 @@
+[Build 31] - 2026-12-23 14:22
+- Park halinde düşük sıcaklık uyarısı başlığı "EL FRENİ DONMA RİSKİ!" yerine "PARK MIN SICAKLIK!" olarak güncellendi.
+
 [Build 30] - 2026-12-23 00:29
 - K-Line Grup 004 üzerinden voltaj okuma özelliği tamamen kaldırıldı; voltaj ölçümü yalnızca GPIO 34 üzerinden devam eder.
 
