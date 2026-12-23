@@ -1,3 +1,6 @@
+[Build 32] - 2026-12-23 15:34
+- Park halinde minimum sıcaklık uyarısına 1 saat (3600 sn) park süresi şartı, 5 saniyelik gösterim süresi ve sarı/kırmızı ünlem üçgeni (⚠️) eklendi.
+
 [Build 31] - 2026-12-23 14:22
 - Park halinde düşük sıcaklık uyarısı başlığı "EL FRENİ DONMA RİSKİ!" yerine "PARK MIN SICAKLIK!" olarak güncellendi.
 
