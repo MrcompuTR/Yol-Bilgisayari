@@ -1,3 +1,6 @@
+[Build 45] - 2026-12-24 12:31
+- TFT ana ekranındaki hararet yazısının (y=53) hız limitörü temizleme alanı tarafından silinmesi düzeltildi.
+
 [Build 44] - 2026-12-24 12:31
 - TFT ana ekranındaki hararet yazısının (y=53) hız limitörü temizleme alanı tarafından silinmesi düzeltildi.
 
