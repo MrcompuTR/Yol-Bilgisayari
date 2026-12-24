@@ -1,1 +1,1 @@
-- Konfor Modülü (0x46) bağlantısında 1J0959799Q uyumu için 9600 baud öncelikli hale getirildi (9600 -> 10400).
+- TFT ekranında Akü Voltajı satırının hemen altına aynı font ve boyutta "Hararet:" satırı eklendi.
