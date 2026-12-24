@@ -1,3 +1,6 @@
+[Build 34] - 2026-12-24 08:16
+- K-Line Kalibrasyon -> Konfor Modülü (0x46) seçildiğinde altında yanlışlıkla görünen LPG/Yakıt bölümü Konfor Modülü kutusunun dışına alındı.
+
 [Build 33] - 2026-12-24 08:07
 - Konfor Modülü (0x46) otomatik kapı kilitleme (/set_autolock) bağlantısına 10400 baud desteği eklendi (10400 -> 9600).
 
