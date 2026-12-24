@@ -1,3 +1,6 @@
+[Build 37] - 2026-12-24 09:47
+- Konfor Modülü (0x46) bağlantısında 1J0959799Q uyumu için 9600 baud öncelikli hale getirildi (9600 -> 10400).
+
 [Build 36] - 2026-12-24 08:28
 - K-Line Kalibrasyon & Ayarlar kutusunun altındaki mükerrer LPG/Yakıt bölümü tamamen kaldırıldı.
 
