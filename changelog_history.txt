@@ -1,3 +1,6 @@
+[Build 33] - 2026-12-24 08:07
+- Konfor Modülü (0x46) otomatik kapı kilitleme (/set_autolock) bağlantısına 10400 baud desteği eklendi (10400 -> 9600).
+
 [Build 32] - 2026-12-23 15:34
 - Park halinde minimum sıcaklık uyarısına 1 saat (3600 sn) park süresi şartı, 5 saniyelik gösterim süresi ve sarı/kırmızı ünlem üçgeni (⚠️) eklendi.
 
