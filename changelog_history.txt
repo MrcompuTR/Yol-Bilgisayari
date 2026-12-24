@@ -1,3 +1,6 @@
+[Build 44] - 2026-12-24 12:31
+- TFT ana ekranındaki hararet yazısının (y=53) hız limitörü temizleme alanı tarafından silinmesi düzeltildi.
+
 [Build 43] - 2026-12-24 12:28
 - TFT ana ekranında akü voltajı (12.5V) eski konumuna alındı ve hararet (90C) hemen altına (y=51) yerleştirildi.
 

@@ -1,1 +1,1 @@
-- TFT ana ekranında akü voltajı (12.5V) eski konumuna alındı ve hararet (90C) hemen altına (y=51) yerleştirildi.
+- TFT ana ekranındaki hararet yazısının (y=53) hız limitörü temizleme alanı tarafından silinmesi düzeltildi.
