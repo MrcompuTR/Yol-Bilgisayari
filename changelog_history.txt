@@ -1,3 +1,6 @@
+[Build 40] - 2026-12-24 12:19
+- TFT ana ekranında akü voltajının hemen altına aynı font ve boyutta hararet sıcaklığı (°C) eklendi.
+
 [Build 39] - 2026-12-24 12:17
 - TFT ekranında Akü Voltajı satırının hemen altına aynı font ve boyutta "Hararet:" satırı eklendi.
 

@@ -1,1 +1,1 @@
-- TFT ekranında Akü Voltajı satırının hemen altına aynı font ve boyutta "Hararet:" satırı eklendi.
+- TFT ana ekranında akü voltajının hemen altına aynı font ve boyutta hararet sıcaklığı (°C) eklendi.
