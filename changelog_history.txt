@@ -1,3 +1,6 @@
+[Build 41] - 2026-12-24 12:23
+- TFT ana ekranında akü voltajı ve hararet yan yana "12.6V | 90.0°C" şeklinde tek satırda birleştirildi.
+
 [Build 40] - 2026-12-24 12:19
 - TFT ana ekranında akü voltajının hemen altına aynı font ve boyutta hararet sıcaklığı (°C) eklendi.
 
