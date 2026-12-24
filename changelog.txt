@@ -1,1 +1,1 @@
-- TFT ana ekranının sağ üst köşesindeki akü voltajı satırına ayraçla hararet eklendi (ör. 12.5V|90C).
+- TFT ana ekranında akü voltajı (12.5V) eski konumuna alındı ve hararet (90C) hemen altına (y=51) yerleştirildi.

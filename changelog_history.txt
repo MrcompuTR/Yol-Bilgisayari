@@ -1,3 +1,6 @@
+[Build 43] - 2026-12-24 12:28
+- TFT ana ekranında akü voltajı (12.5V) eski konumuna alındı ve hararet (90C) hemen altına (y=51) yerleştirildi.
+
 [Build 42] - 2026-12-24 12:26
 - TFT ana ekranının sağ üst köşesindeki akü voltajı satırına ayraçla hararet eklendi (ör. 12.5V|90C).
 
