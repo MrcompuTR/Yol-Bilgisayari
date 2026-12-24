@@ -1,3 +1,6 @@
+[Build 35] - 2026-12-24 08:23
+- Ortalama yakıt tüketimi (L/100km) gösterimi için minimum mesafe eşiği orijinal VW MFA mantığına uygun olarak 0.5 km'den 2.0 km'ye çıkarıldı (kısa mesafede rölanti sıçramasını önler).
+
 [Build 34] - 2026-12-24 08:16
 - K-Line Kalibrasyon -> Konfor Modülü (0x46) seçildiğinde altında yanlışlıkla görünen LPG/Yakıt bölümü Konfor Modülü kutusunun dışına alındı.
 
