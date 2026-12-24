@@ -1,1 +1,1 @@
-- Ortalama yakıt tüketimi (L/100km) gösterimi için minimum mesafe eşiği orijinal VW MFA mantığına uygun olarak 0.5 km'den 2.0 km'ye çıkarıldı (kısa mesafede rölanti sıçramasını önler).
+- K-Line Kalibrasyon & Ayarlar kutusunun altındaki mükerrer LPG/Yakıt bölümü tamamen kaldırıldı.

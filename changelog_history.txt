@@ -1,3 +1,6 @@
+[Build 36] - 2026-12-24 08:28
+- K-Line Kalibrasyon & Ayarlar kutusunun altındaki mükerrer LPG/Yakıt bölümü tamamen kaldırıldı.
+
 [Build 35] - 2026-12-24 08:23
 - Ortalama yakıt tüketimi (L/100km) gösterimi için minimum mesafe eşiği orijinal VW MFA mantığına uygun olarak 0.5 km'den 2.0 km'ye çıkarıldı (kısa mesafede rölanti sıçramasını önler).
 
