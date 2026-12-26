@@ -1,2 +1,2 @@
-Build 82:
-- Kullanıcı arayüzündeki tüm (0x01), (0x03), (0x08), (0x15), (0x17), (0x46) hex kodları kaldırıldı
+Build 83:
+- Arıza Kodu Tarama bilgi metinlerindeki kalan (0x01), (0x03), (0x46) hex kodları kaldırıldı
