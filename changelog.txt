@@ -1,2 +1,2 @@
-Build 78:
-- ABS (0x03 MK60) KWP2000 DTC okuması 0x18 02 ve 0x13 (ReadDTCs) desteğiyle güncellendi
+Build 79:
+- ABS (0x03 MK60) KWP2000 arıza tarama yanıtı anlaşılır Türkçe olarak biçimlendirildi
