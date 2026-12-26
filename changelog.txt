@@ -1,2 +1,2 @@
-Build 81:
-- ABS (0x03 MK60) KWP2000 test başlatma öncesine Extended Diagnostic Session (0x10 0x89) eklendi
+Build 82:
+- Kullanıcı arayüzündeki tüm (0x01), (0x03), (0x08), (0x15), (0x17), (0x46) hex kodları kaldırıldı
