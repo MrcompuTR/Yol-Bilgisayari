@@ -1,2 +1,2 @@
-Build 80:
-- ABS (0x03 MK60) test başlatma (abs_start) KWP2000 (ISO 14230, target 0x28, service 0x30) protokolüne geçirildi
+Build 81:
+- ABS (0x03 MK60) KWP2000 test başlatma öncesine Extended Diagnostic Session (0x10 0x89) eklendi
