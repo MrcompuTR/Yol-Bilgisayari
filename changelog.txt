@@ -1,9 +1,2 @@
-Build 76:
-- ABS (0x03 MK60) KWP2000 5-baud TX polaritesi düzeltildi
-- ABS (0x03) için KWP2000 (ISO 14230) arıza okuma/silme katmanı eklendi
-- STFT/LTFT (Grup 006 / 008) okumaları geri eklendi
-- Kadran Test Modu (0x04 + 500 ms 0x09 keep-alive) ve ABS Test paneli eklendi
-- Kadran (0x17 @ 10400 baud) K2 toplam kilometre (412.460 km) okuma eklendi
-- Gerçek hız (0x01 G2 b5) ve Trip 1/2 hız entegrasyonu eklendi
-- Hararet sıçrama filtresi ve 2. okuma teyidi eklendi
-- GALA hız/trip eşitleme panelleri kaldırıldı
+Build 77:
+- ABS (0x03 MK60) KWP2000 uyandırması doğrulanmış kwConnect(0x03, 10400, skipBlocks=true) ile birleştirildi
