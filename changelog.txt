@@ -1,4 +1,3 @@
-﻿v1.1 Build 97 (27.12.2026)
-- Detayli forensik cokme raporu sistemi (RTC_NOINIT_ATTR + /crash_report.txt) eklendi.
-- Her cokmede Core 0/Core 1 reset kodu, cokme ani ve onceki kod asamasi, RAM (bos/min/en buyuk blok), Wi-Fi/BLE/K-Line durumu, calisma suresi ve arac verileri (hiz, RPM, hararet, aku, CPU) kaydedilir.
-- Sistem Sagligi paneline 'Detayli Cokme Raporlari' goruntuleme, indirme ve temizleme butonlari eklendi.
+﻿Android v1.51 Build 51 (27.12.2026)
+- Android 13/14/15 (API 33+) BLE canli bildirim (onCharacteristicChanged / writeDescriptor) uyumsuzlugu giderildi; hararet, devir, voltaj ve tum canli veriler artik aninda akar.
+- Bluetooth Canli Panel ustune renkli baglanti durumu gostergesi (Yesil: Bagli, Sari: Araniyor, Kirmizi: Bagli Degil), son veri saati ve 'Yeniden Baglan' butonu eklendi.
