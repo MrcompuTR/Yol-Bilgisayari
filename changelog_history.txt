@@ -1,4 +1,7 @@
-﻿v1.2 Build 10 (27.12.2026)
+﻿v1.2 Build 11 (27.12.2026)
+- Fren ve debriyaj pedal musurleri icin KW1281 0xE7 A/B bayt okumasi ve Grup 066 -> Grup 006 yedek gecisi eklendi.
+
+v1.2 Build 10 (27.12.2026)
 - Simos 2.1 Kanal 00 sifirlama: 0x21 (Oku) NACK donse bile dogrudan 0x22 (Test), 0x2A [00,00,00] ve 0x2A [00] komutlari gonderilir ve ECU ham yanit kodlari raporlanir.
 
 v1.2 Build 9 (27.12.2026)
@@ -551,6 +554,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
