@@ -1,3 +1,2 @@
-﻿v1.2 Build 9 (27.12.2026)
-- Gaz kelebegi adaptasyonu sonucunda ECU'nun dondugu canli adaptasyon durumu (ADP OK / ADP RUN / HATA) ekranda gosterilir.
-- Canli Veriler (/canli_veriler) ekranina Debriyaj, Fren ve Gaz Pedali (%) canli basili/serbest gostergeleri eklendi.
+﻿v1.2 Build 10 (27.12.2026)
+- Simos 2.1 Kanal 00 sifirlama: 0x21 (Oku) NACK donse bile dogrudan 0x22 (Test), 0x2A [00,00,00] ve 0x2A [00] komutlari gonderilir ve ECU ham yanit kodlari raporlanir.
