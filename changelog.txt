@@ -1,2 +1,3 @@
-﻿Android v1.56 Build 56 (27.12.2026)
-- Android 14/15 uzerinde takilmaya yol acabilen gizli API refreshGattCache() kaldirildi; discoverServices() dogrudan ve tam hata yakalamali olarak baslatiliyor.
+﻿v1.1 Build 99 + Android v1.57 (27.12.2026)
+- GATT servis kesfi takilmasini kokten cozen BLE Canli Yayin (Beacon Telemetri) mimarisi eklendi.
+- ESP32 her saniye 20 baytlik canli telemetriyi (hiz, RPM, hararet, aku, dis sicaklik, STFT/LTFT, yakit, Trip 1/2, vites) BLE yayin paketine gomer; Android eslesme veya servis kesfi beklemeden aninda okur.
