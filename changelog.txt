@@ -1,3 +1,2 @@
-﻿Android v1.58 Build 58 (27.12.2026)
-- Baglanti & Sistem Ayarlari menusune 'Arac Bluetooth Aygitini Sec' ve 'Aygit baglaninca Hotspot ekranini ac' otomasyonu eklendi.
-- Secili Bluetooth aygiti (or. arac teybi) baglandiginda uygulama otomatik tetiklenir ve sizi dogrudan Hotspot (Baglanti Noktasi) ekranina yonlendirir.
+﻿v1.2 Build 3 (27.12.2026)
+- Cihazin Wi-Fi agina baglanildiginda INT_WDT cokmesine neden olan onWiFiEvent() icindeki kritik bolge (portENTER_CRITICAL) icinde WiFi.softAPgetStationNum() cagrisi kaldirildi.
