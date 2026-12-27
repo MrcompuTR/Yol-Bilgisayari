@@ -1,4 +1,10 @@
-﻿v1.1 Build 95 (27.12.2026)
+﻿v1.1 Build 96 + Android v1.50 (27.12.2026)
+- ESP32'ye NimBLE Bluetooth Low Energy (BLE) hibrit servisi eklendi (Wi-Fi ile birlikte calisir).
+- Android uygulamasina otomatik BLE baglantisi, BLE Canli Panel, BLE uzerinden otomatik GPS rota & telemetri kaydi ve akilli park konumu eklendi.
+- Wi-Fi gerektiren ozelliklerde (Ariza Tarama, Arac Ayarlari, Canli Olcum, OTA) cihaz Wi-Fi'sine baglanma veya Hotspot acma secenekli bilgilendirme penceresi eklendi.
+- Baglanti & Sistem Ayarlari menusune 'Araca binince otomatik Hotspot ac' ayari eklendi.
+
+v1.1 Build 95 (27.12.2026)
 - Hararet uyarisi esigi stop-calistir isi birikmesine karsi 105C (sifirlama 101C) olarak guncellendi.
 - Hararet uyarisinda Kara Kutu (LittleFS) yazimi sirasinda Core 0 K-Line kesmeleriyle cakisan Kesme WDT (ESP_RST_INT_WDT) yeniden baslatma sorunu cozuldu.
 - Trip metre mesafe hesabi Golf 4 kadranina esitlenecek sekilde kalibre edildi (0.9406 duzeltme katsayisi: 75.7 km -> 71.2 km).
@@ -473,3 +479,4 @@
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
