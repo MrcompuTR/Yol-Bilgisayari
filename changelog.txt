@@ -1,3 +1,2 @@
-﻿v1.2 Build 19 + Android v1.61 (27.12.2026)
-- BLE uzerinden gonderilen uzun Wi-Fi adi/sifresinin 20 baytta kesilme sorunu MTU 247 + onayli yazma (WRITE_TYPE_DEFAULT) ve ESP32 tarafinda WiFi.disconnect() + WiFi.begin() ile cozuldu.
-- Bluetooth Canli Panel'e cihazi sifirdan yeniden baslatan 'Cihazi Yeniden Baslat (BLE)' komutu eklendi.
+﻿v1.2 Build 20 (27.12.2026)
+- Wi-Fi+BLE eszamanli GATT baglantisi icin esp_wifi_set_ps(WIFI_PS_MIN_MODEM) eklendi ve GATT istemcisi bagliyken Beacon guncellemesi duraklatilarak REBOOT / SETWIFI komutlarinin kesintisiz ulasmasi saglandi.
