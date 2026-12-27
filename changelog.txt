@@ -1,2 +1,2 @@
-﻿v1.1 Build 98 (27.12.2026)
-- ESP32 NimBLE 2.x GATT sunucusu baslatma (ybBleServer->start() + enableScanResponse) eklendi ve baglanti aninda servis kesfini tikan updateConnParams kaldirildi.
+﻿Android v1.54 Build 54 (27.12.2026)
+- BLE baglantisinda eski GATT onbellegini temizleyen refreshGattCache() ve 3.8 sn zaman asiminda otomatik servis kesfi yeniden denemesi eklendi.
