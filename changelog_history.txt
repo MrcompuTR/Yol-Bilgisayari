@@ -1,4 +1,7 @@
-﻿Android v1.53 Build 53 (27.12.2026)
+﻿v1.1 Build 98 (27.12.2026)
+- ESP32 NimBLE 2.x GATT sunucusu baslatma (ybBleServer->start() + enableScanResponse) eklendi ve baglanti aninda servis kesfini tikan updateConnParams kaldirildi.
+
+Android v1.53 Build 53 (27.12.2026)
 - BLE servis kesfi yaris durumu (gatt referansi) duzeltildi ve detayli adim durumlari eklendi.
 - HyperOS / Android 14-15 uzerinde BLE bildirimleri gelmese bile 1.2 saniyede bir dogrudan veri okuyan (readCharacteristic) yedek mekanizma eklendi.
 
@@ -495,6 +498,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
