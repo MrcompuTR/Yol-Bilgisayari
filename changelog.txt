@@ -1,3 +1,3 @@
-﻿v1.2 Build 7 (27.12.2026)
-- ECU Ogrenme Sifirla protokolu (once Kanal 00 okuma, sonra kaydetme, ardindan STFT/LTFT yakit duzeltmelerini sifirlayan 0x05 komutu ve NACK kontrolu) duzeltildi.
-- Gaz Kelebegi Adaptasyonu ve ECU Ogrenme Sifirla butonlarina islem oncesi onay (teyit) penceresi eklendi.
+﻿v1.2 Build 8 (27.12.2026)
+- ECU Ogrenme Sifirla (Kanal 00) tam 3 adimli KW1281/VCDS sirasina (Oku 0x21 -> Test 0x22 -> Kaydet 0x2A) alindi.
+- Gaz Kelebegi Adaptasyonu (Grup 098 / otomatik yedek Grup 060) artik oturumu 10 saniye canli tutarak kelebek motorunun tam kalibrasyonunu tamamlamasini saglar.
