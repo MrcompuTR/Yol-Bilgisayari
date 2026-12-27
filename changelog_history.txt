@@ -1,3 +1,8 @@
+﻿v1.1 Build 95 (27.12.2026)
+- Hararet uyarisi esigi stop-calistir isi birikmesine karsi 105C (sifirlama 101C) olarak guncellendi.
+- Hararet uyarisinda Kara Kutu (LittleFS) yazimi sirasinda Core 0 K-Line kesmeleriyle cakisan Kesme WDT (ESP_RST_INT_WDT) yeniden baslatma sorunu cozuldu.
+- Trip metre mesafe hesabi Golf 4 kadranina esitlenecek sekilde kalibre edildi (0.9406 duzeltme katsayisi: 75.7 km -> 71.2 km).
+
 [Build 94] - 2026-12-27 13:54
 - Çoklu araç desteği için Airbag ünitesi tekrar eklendi; seçildiğinde büyük kırmızı 65535 uyarı kutusu gösterilir ve Kimlik Oku, Arıza Tara, Arızaları Sil ile Bağlantı Testi öncesinde 3 aşamalı kesin onay (confirmAirbagTriple) sorulur (Oto Tam Tarama Airbag'i atlamaya devam eder).
 - Mobil uygulama v1.49 (Build 49): GPS Rota Takibi artık araca binip cihaza bağlanınca otomatik başlar (kontak kapanıp bağlantı kesilince otomatik kaydeder; anahtarla kapatılabilir) ve rota boyunca Toplam Kilometre (başlangıç→bitiş), Hız (ort/maks), Dış Sıcaklık (başlangıç/bitiş/min/maks), Hararet (ort/maks), Maks Devir, Akü Voltajı, Ortalama Tüketim ve Trafik Bekleme verilerini birlikte kaydeder; GPX ve WhatsApp özet paylaşımı eklendi.
