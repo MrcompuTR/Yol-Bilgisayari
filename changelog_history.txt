@@ -1,3 +1,6 @@
+[Build 89] - 2026-12-27 11:27
+- Ağ tarayıcılarında ve modem/router listelerinde ESP32/MAC adı yerine "Yol-Bilgisayari" görünmesi için WiFi/AP hostname ayarı eklendi.
+
 [Build 88] - 2026-12-27 11:20
 - Arıza Kodu Tarama bölümüne güvenli "Kimlik Oku" butonu eklendi (arıza tarama komutu göndermeden modül parça no ve sürüm bilgisini okur).
 - Airbag modülünde bağlantı anında kimlik otomatik kontrol edilir; riskli 6Q0 909 605 A / 1C0 909 605 A serisi tespit edilirse arıza tarama/silme iptal edilip nedeni kullanıcıya açıklanır.
