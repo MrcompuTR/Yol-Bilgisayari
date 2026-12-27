@@ -1,4 +1,7 @@
-﻿v1.2 Build 16 + Android v1.60 (27.12.2026)
+﻿v1.2 Build 17 (27.12.2026)
+- Motor ECU Grup 1-25 voltaj/veri taramasi icin /vscan ucu eklendi.
+
+v1.2 Build 16 + Android v1.60 (27.12.2026)
 - Bluetooth Canli Panel uzerinden cihazin kendi Wi-Fi agina baglanmadan dogrudan harici Wi-Fi / Hotspot adi ve sifresi gonderip kaydetme (SETWIFI) ozelligi eklendi.
 
 v1.2 Build 15 (27.12.2026)
@@ -572,6 +575,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 

@@ -1,2 +1,2 @@
-﻿v1.2 Build 16 + Android v1.60 (27.12.2026)
-- Bluetooth Canli Panel uzerinden cihazin kendi Wi-Fi agina baglanmadan dogrudan harici Wi-Fi / Hotspot adi ve sifresi gonderip kaydetme (SETWIFI) ozelligi eklendi.
+﻿v1.2 Build 17 (27.12.2026)
+- Motor ECU Grup 1-25 voltaj/veri taramasi icin /vscan ucu eklendi.
