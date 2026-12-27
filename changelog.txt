@@ -1,2 +1,2 @@
-﻿Android v1.54 Build 54 (27.12.2026)
-- BLE baglantisinda eski GATT onbellegini temizleyen refreshGattCache() ve 3.8 sn zaman asiminda otomatik servis kesfi yeniden denemesi eklendi.
+﻿Android v1.55 Build 55 (27.12.2026)
+- BLE Canli Panel'e 600 ms aralikla dogrudan durum ve telemetri ceken getBleSnapshot() koprusu eklendi (WebView push gecikmeleri tamamen ortadan kaldirildi).
