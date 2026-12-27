@@ -1,3 +1,8 @@
+[Build 88] - 2026-12-27 11:20
+- Arıza Kodu Tarama bölümüne güvenli "Kimlik Oku" butonu eklendi (arıza tarama komutu göndermeden modül parça no ve sürüm bilgisini okur).
+- Airbag modülünde bağlantı anında kimlik otomatik kontrol edilir; riskli 6Q0 909 605 A / 1C0 909 605 A serisi tespit edilirse arıza tarama/silme iptal edilip nedeni kullanıcıya açıklanır.
+- Arıza tarama/silme çıktılarındaki teknik hex etiketleri temizlendi ve okunan ünite kimliği sonuç başlığına eklendi.
+
 [Build 87] - 2026-12-27 10:47
 - K-Line Bağlantı Testi açılır listesindeki parantez içi teknik etiketler kaldırıldı.
 - Motor ECU bölümündeki Gaz Kelebeği Adaptasyonu ve ECU Öğrenme Sıfırla butonları modern tasarımla yenilendi.

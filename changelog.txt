@@ -1,5 +1,4 @@
-Build 87:
-- K-Line Bağlantı Testi açılır listesindeki parantez içi teknik etiketler (0x46, 0x17, 0x03, 0x15, KW1281, KWP2000) kaldırıldı
-- Motor ECU bölümündeki Gaz Kelebeği Adaptasyonu ve ECU Öğrenme Sıfırla butonları modern tasarımla yenilendi
-- Ana sayfada Güncel Sürüş Bilgileri kartı Arıza Kodu Tarama kartının üzerine taşındı
-- Kullanım kılavuzu ve bilgi metinlerindeki kalan (DTC) ve (0x46) etiketleri kaldırıldı
+Build 88:
+- Arıza Kodu Tarama bölümüne güvenli "Kimlik Oku" butonu eklendi (arıza tarama komutu göndermeden modül parça no / sürüm bilgisini okur)
+- Airbag modülünde bağlantı anında kimlik otomatik kontrol edilir; riskli 6Q0 909 605 A / 1C0 909 605 A serisi tespit edilirse arıza tarama/silme iptal edilip nedeni kullanıcıya açıklanır
+- Arıza tarama ve silme çıktılarındaki teknik hex etiketleri temizlendi; okunan ünite kimliği sonuç başlığına eklendi
