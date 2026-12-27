@@ -1,4 +1,8 @@
-﻿v1.2 Build 5 (27.12.2026)
+﻿v1.2 Build 6 (27.12.2026)
+- Tum uniteler (Motor, Kadran, ABS, Airbag, Konfor vb.) icin ariza tarama ve kimlik okuma ciktisi 'Parca No' + 'Uretici' (Siemens Simos, Bosch, VDO, Motometer, ATE/Teves, TRW vb.) duzenine gecirildi.
+- ID emojisi tum buton ve ciktilardan kaldirilip etiket ikonu ile degistirildi.
+
+v1.2 Build 5 (27.12.2026)
 - Ariza kodu tarama ciktisi sadelestirildi: ustte sadece tek satir temiz unite ID'si, altinda sola hizali numarali ariza listesi veya 'Ariza kodu yok.' gosterilir.
 
 v1.2 Build 4 + Android v1.59 (27.12.2026)
@@ -532,6 +536,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
