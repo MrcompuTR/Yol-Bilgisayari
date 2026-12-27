@@ -1,3 +1,130 @@
+[Build 87] - 2026-12-27 10:47
+- K-Line Bağlantı Testi açılır listesindeki parantez içi teknik etiketler kaldırıldı.
+- Motor ECU bölümündeki Gaz Kelebeği Adaptasyonu ve ECU Öğrenme Sıfırla butonları modern tasarımla yenilendi.
+- Ana sayfada Güncel Sürüş Bilgileri kartı Arıza Kodu Tarama kartının üzerine taşındı.
+- Kullanım kılavuzu ve bilgi metinlerindeki kalan (DTC) ve (0x46) etiketleri kaldırıldı.
+
+[Build 86] - 2026-12-27 10:39
+- Araç Kalibrasyon & Ayarlar ve K-Line Bağlantı Testi bilgi metinleri sadeleştirildi, teknik ifadeler ve parantez içi kodlar kaldırıldı.
+
+[Build 85] - 2026-12-27 10:30
+- GitHub OTA zaman aşımı 15 sn ve görev yığını 12 KB olarak artırıldı; hata mesajına sayısal hata kodu eklendi.
+
+[Build 84] - 2026-12-27 02:10
+- 'K-Line Kalibrasyon & Ayarlar' başlığı 'Araç Kalibrasyon & Ayarlar' olarak güncellendi.
+- Buton ve açıklamalardaki parantez içi grup/kanal/RPM teknik etiketleri kaldırıldı.
+
+[Build 83] - 2026-12-27 02:06
+- Arıza Kodu Tarama bilgi metinlerindeki kalan parantez içi hex kodları kaldırıldı.
+
+[Build 82] - 2026-12-27 01:18
+- Kullanıcı arayüzündeki tüm parantez içi modül hex kodları kaldırıldı.
+
+[Build 81] - 2026-12-27 00:43
+- ABS (MK60) KWP2000 test başlatma öncesine Extended Diagnostic Session (0x10 0x89) eklendi.
+
+[Build 80] - 2026-12-27 00:36
+- ABS (MK60) test başlatma KWP2000 protokolüne (target 0x28, service 0x30) geçirildi.
+
+[Build 79] - 2026-12-27 00:35
+- ABS (MK60) KWP2000 arıza tarama yanıtı anlaşılır Türkçe olarak biçimlendirildi.
+
+[Build 78] - 2026-12-27 00:32
+- ABS (MK60) KWP2000 DTC okuması 0x18 02 ve 0x13 (ReadDTCs) desteğiyle güncellendi.
+
+[Build 77] - 2026-12-27 00:29
+- ABS KWP2000 uyandırması doğrulanmış kwConnect(0x03, 10400, skipBlocks=true) ile birleştirildi.
+
+[Build 76] - 2026-12-27 00:26
+- ABS KWP2000 5-baud TX polaritesi düzeltildi (LOW=boşta/12V, HIGH=aktif/0V).
+
+[Build 75] - 2026-12-27 00:24
+- ABS (MK60) için KWP2000 (ISO 14230) arıza okuma/silme katmanı eklendi.
+
+[Build 74] - 2026-12-27 00:20
+- kwConnect içinde ~kw2 sonrasında 15 ms bekleme ve RX tampon temizleme eklendi.
+
+[Build 73] - 2026-12-27 00:16
+- kwReadBlock içindeki complement ACK gecikmesi 5 ms'den 10 ms'ye çıkarıldı.
+
+[Build 72] - 2026-12-27 00:13
+- Araç Ayarları -> K-Line seçicisine ABS / Fren adım adım test paneli (Başlat/İleri/Bitir) eklendi.
+
+[Build 71] - 2026-12-27 00:12
+- kwReadBlock bekleme süreleri artırıldı (len: 1500 ms, bayt arası: 600 ms).
+
+[Build 70] - 2026-12-27 00:09
+- K-Line arıza taramasında her baud hızının (10400/9600/4800) hata sonucu ayrı ayrı listeleniyor.
+
+[Build 69] - 2026-12-27 00:06
+- kwConnect içindeki 0x55 bekleme süresi 1000 ms'den 2500 ms'ye çıkarıldı.
+
+[Build 68] - 2026-12-27 00:01
+- K-Line arıza taraması tüm modüllerde 300 ms hat dinlendirmeyle 10400/9600/4800 baud deniyor.
+
+[Build 67] - 2026-12-27 00:00
+- Ana sayfa başlığı 'Arıza Kodu Tarama' olarak güncellendi ve OBD / K-Line anahtarı aynı kutuya eklendi.
+
+[Build 66] - 2026-12-26 23:54
+- Kadran Hız Eşitleme ve Trip Mesafesi Eşitleme panelleri web arayüzünden kaldırıldı.
+
+[Build 65] - 2026-12-26 23:49
+- Motor ECU döngüsüne Grup 006 (LTFT) ve Grup 008 (STFT) okumaları geri eklendi.
+
+[Build 64] - 2026-12-26 23:45
+- Kadran Test Modu için loop() içine 500 ms'de bir 0x09 keep-alive (ACK) eklendi; test çalışır hale getirildi.
+
+[Build 63] - 2026-12-26 23:43
+- Kadran Output Test komutu 0x30 yerine gerçek KW1281 komutu 0x04 olarak düzeltildi.
+
+[Build 62] - 2026-12-26 23:39
+- Kadran testi (cluster_start) doğrudan 0x17 @ 10400 baud ile bağlanacak şekilde güncellendi.
+
+[Build 61] - 2026-12-26 23:33
+- Web Ana Sayfa Toplam KM satırına binlik ayraç (ör. 412.460 km) eklendi.
+
+[Build 60] - 2026-12-26 23:30
+- Açılışta kadrandan (0x17 @ 10400 baud) Grup 002 (Formula 36) ile gerçek toplam KM okuma eklendi.
+
+[Build 59] - 2026-12-26 23:28
+- /kscan endpoint'ine 10400/9600/4800 baud denemesi eklendi.
+
+[Build 58] - 2026-12-26 23:21
+- Kadran (0x17) Grup 1-5 ham tarama endpoint'i (/kscan) eklendi.
+
+[Build 57] - 2026-12-26 23:18
+- Açılışta 1 kez kadrandan toplam KM okuma eklendi.
+
+[Build 56] - 2026-12-26 23:16
+- Web Ana Sayfa'ya canlı Toplam KM satırı eklendi.
+
+[Build 55] - 2026-12-26 23:12
+- /data JSON çıktısına odoKm alanı eklendi.
+
+[Build 54] - 2026-12-26 23:07
+- Trip 1/2 mesafe biriktirmesi Motor ECU Grup 002 gerçek hız verisine bağlandı (dtMs <= 5000 korumalı).
+
+[Build 53] - 2026-12-26 23:01
+- Araç hızı Motor ECU Grup 002 b5 byte'ına bağlandı (GALA hız okuması kapatıldı).
+
+[Build 52] - 2026-12-26 22:53
+- Motor ECU Grup 1-10 ham tarama endpoint'i (/gscan) eklendi.
+
+[Build 51] - 2026-12-26 22:47
+- /g5 ham byte teşhis endpoint'i eklendi.
+
+[Build 50] - 2026-12-26 22:43
+- GALA hız güncellemesi devre dışı bırakıldı.
+
+[Build 49] - 2026-12-26 22:39
+- Hatalı Motor ECU Grup 005 Alan 3 hız ataması kaldırıldı.
+
+[Build 48] - 2026-12-26 22:37
+- Hararet sıçrama filtresi (>15°C için 2 ardışık okuma) ve yüksek hararet alarmı için 2. okuma teyidi eklendi.
+
+[Build 47] - 2026-12-26 22:36
+- LM393P için UART TX tersleme (uart_set_line_inverse) eklendi; hararet ondalıklı gösterim, resetTrip1/2 yakıt sıfırlama ve hararet alarmı (RPM > 300 && >= 102°C) iyileştirildi.
+
 [Build 46] - 2026-12-24 12:36
 - TFT ana ekranındaki hararet göstergesinde veri henüz okunamadığında -127C yazması yerine --C göstermesi sağlandı.
 
