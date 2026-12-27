@@ -1,2 +1,2 @@
-﻿Android v1.55 Build 55 (27.12.2026)
-- BLE Canli Panel'e 600 ms aralikla dogrudan durum ve telemetri ceken getBleSnapshot() koprusu eklendi (WebView push gecikmeleri tamamen ortadan kaldirildi).
+﻿Android v1.56 Build 56 (27.12.2026)
+- Android 14/15 uzerinde takilmaya yol acabilen gizli API refreshGattCache() kaldirildi; discoverServices() dogrudan ve tam hata yakalamali olarak baslatiliyor.
