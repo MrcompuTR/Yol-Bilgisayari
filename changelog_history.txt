@@ -1,4 +1,9 @@
-﻿v1.2 Build 11 (27.12.2026)
+﻿v1.2 Build 12 (27.12.2026)
+- Aku voltaji artik K-Line bagliyken dogrudan Motor ECU Grup 004 uzerinden okunur (K-Line kapaliyken ADC yedegi devreye girer).
+- Simos 2.1 ECU sifirlama icin 5 baytlik WSC'li 0x2A ve Temel Ayarlar (0x28) Grup 000 komutlari eklendi.
+- Ekrandaki mavi soguk motor noktasi ve ana sayfadaki kar ikonu kaldirildi.
+
+v1.2 Build 11 (27.12.2026)
 - Fren ve debriyaj pedal musurleri icin KW1281 0xE7 A/B bayt okumasi ve Grup 066 -> Grup 006 yedek gecisi eklendi.
 
 v1.2 Build 10 (27.12.2026)
@@ -554,6 +559,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
