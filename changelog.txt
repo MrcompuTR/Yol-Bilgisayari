@@ -1,8 +1,2 @@
-Build 92:
-- Gerçek Kalan Menzil ve Otomatik Yakıt Alımı Algılama eklendi (kadran depo litresi okunur; +5 L artışta yakıt alımı otomatik kaydedilir; TFT ve Web'de kalan menzil gösterilir)
-- Sürüş içi Vites & Ekonomik Vites Önerisi (V1-V5 ^/v) ve Mavi Soğuk Motor (< 70°C) göstergesi TFT ekran ve Web'e eklendi
-- 30 saniyelik Akıllı Kara Kutu (RAM Ring Buffer) eklendi; sert fren, hararet, şarj/voltaj veya yakıt karışım alarmında son 30 sn kayıt altına alınır
-- Erken Teşhis Anomali Uyarıları güçlendirildi (STFT+LTFT >= ±%15 60 sn uyarısı ve motor çalışırken < 13.2V / > 14.8V 8 sn şarj/konjektör koruması)
-- Çoklu Motor ECU Profili algılama, tek tıkla Otomatik Tam Tarama (Auto-Scan — Airbag 65535 koruması ile hariç), Canlı Ölçüm Blokları (/canli_veriler) grafikleri ve ABS 4 Tekerlek Hızı testi eklendi
-- Sistem Sağlığı paneli, Ayarlar JSON Dışa/İçe Aktarma, OTA sonrası akıllı yeniden bağlanma ve PWA (/manifest.json + /icon.svg) eklendi
-- Mobil uygulama v1.48 (Build 48): Wi-Fi kopma tetikleyicili Akıllı Park Konumu (not + yürüyüş rotası), Bakım/Muayene/KM bildirimleri, GPS Rota Haritası (GPX paylaşım), Ana Ekran Widget'ı, Yatay HUD + Cam Yansıtma Modu, Arıza Geçmişi (WhatsApp paylaşım), Yakıt Defteri ve tek dosya Tam Profil Yedekleme eklendi
+Build 93:
+- Güvenlik güncellemesi: Golf 4 6Q0 909 605 A serisinde yalnızca K-Line bağlantısı (0x15) açmanın bile 65535 bellek hatasını tetikleyebilmesi nedeniyle Airbag (0x15) erişimi hem menülerden hem de düşük seviye K-Line protokol katmanından tamamen kaldırılıp engellendi

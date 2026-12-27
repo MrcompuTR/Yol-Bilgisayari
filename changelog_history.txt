@@ -1,3 +1,5 @@
+[Build 93] - 2026-12-27 13:49
+- Güvenlik güncellemesi: Golf 4 6Q0 909 605 A serisinde yalnızca K-Line bağlantısı (0x15) açmanın bile 65535 bellek hatasını tetikleyebilmesi nedeniyle Airbag (0x15) erişimi hem menülerden hem de düşük seviye K-Line protokol katmanından tamamen kaldırılıp engellendi.
 [Build 92] - 2026-12-27 13:29
 - Gerçek Kalan Menzil ve Otomatik Yakıt Alımı Algılama eklendi (kadran depo litresi okunur; +5 L artışta yakıt alımı otomatik kaydedilir; TFT ve Web'de kalan menzil gösterilir).
 - Sürüş içi Vites & Ekonomik Vites Önerisi (V1-V5 ^/v) ve Mavi Soğuk Motor (< 70°C) göstergesi TFT ekran ve Web'e eklendi.
