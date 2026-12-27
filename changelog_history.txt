@@ -1,4 +1,7 @@
-﻿v1.1 Build 99 + Android v1.57 (27.12.2026)
+﻿v1.2 Build 1 (27.12.2026)
+- BLE tarama yanit paketinin 31 bayt sinirini asan isim + telemetri cakismasi duzeltildi (isim ana pakette, 22 baytlik canli telemetri tarama yanitinda gonderiliyor).
+
+v1.1 Build 99 + Android v1.57 (27.12.2026)
 - GATT servis kesfi takilmasini kokten cozen BLE Canli Yayin (Beacon Telemetri) mimarisi eklendi.
 - ESP32 her saniye 20 baytlik canli telemetriyi (hiz, RPM, hararet, aku, dis sicaklik, STFT/LTFT, yakit, Trip 1/2, vites) BLE yayin paketine gomer; Android eslesme veya servis kesfi beklemeden aninda okur.
 
@@ -511,6 +514,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
