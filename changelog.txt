@@ -1,2 +1,2 @@
-﻿v1.2 Build 17 (27.12.2026)
-- Motor ECU Grup 1-25 voltaj/veri taramasi icin /vscan ucu eklendi.
+﻿v1.2 Build 18 (27.12.2026)
+- Simos 2.1 gercek aku voltaji /vscan ile tespit edilen Grup 005 Hucre 2 (blk[4] * 0.102f) uzerinden okunacak sekilde guncellendi (Bosch/Motronic icin Grup 004 yedegi korundu).
