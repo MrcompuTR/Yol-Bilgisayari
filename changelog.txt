@@ -1,5 +1,4 @@
-﻿v1.1 Build 96 + Android v1.50 (27.12.2026)
-- ESP32'ye NimBLE Bluetooth Low Energy (BLE) hibrit servisi eklendi (Wi-Fi ile birlikte calisir).
-- Android uygulamasina otomatik BLE baglantisi, BLE Canli Panel, BLE uzerinden otomatik GPS rota & telemetri kaydi ve akilli park konumu eklendi.
-- Wi-Fi gerektiren ozelliklerde (Ariza Tarama, Arac Ayarlari, Canli Olcum, OTA) cihaz Wi-Fi'sine baglanma veya Hotspot acma secenekli bilgilendirme penceresi eklendi.
-- Baglanti & Sistem Ayarlari menusune 'Araca binince otomatik Hotspot ac' ayari eklendi.
+﻿v1.1 Build 97 (27.12.2026)
+- Detayli forensik cokme raporu sistemi (RTC_NOINIT_ATTR + /crash_report.txt) eklendi.
+- Her cokmede Core 0/Core 1 reset kodu, cokme ani ve onceki kod asamasi, RAM (bos/min/en buyuk blok), Wi-Fi/BLE/K-Line durumu, calisma suresi ve arac verileri (hiz, RPM, hararet, aku, CPU) kaydedilir.
+- Sistem Sagligi paneline 'Detayli Cokme Raporlari' goruntuleme, indirme ve temizleme butonlari eklendi.
