@@ -1,2 +1,7 @@
-Build 89:
-- Ağ tarayıcılarında ve modem/router listelerinde ESP32/MAC adı yerine "Yol-Bilgisayari" görünmesi için WiFi/AP hostname ayarı eklendi
+Build 90:
+- GALA donanım/kesme/hız kalibrasyon kodları ve Masaüstü Test Modu tamamen kaldırıldı; hız ve Trip/günlük mesafesi saf K-Line Motor ECU verisine geçirildi (eski Trip 1/2 km değerleri otomatik korunur)
+- K-Line sürüşlerinin günlüğe kaydedilmeme (tripLogPulses) ve bağlantı kopunca hız donması (klineSpeedValid) hataları giderildi
+- SemVer OTA (version_info.txt) ile Build 99 -> v1.2 Build 1 geçişi güvence altına alındı; çift çekirdek OTA/K-Line/Wi-Fi mutex korumaları ve Watchdog aboneliği eklendi
+- Airbag 65535 fail-closed koruması güçlendirildi (kimlik okunamazsa veya 6Q0 909 605 A/B, 1C0 909 605 A ise engellenir)
+- KWP2000 ABS, KW1281 DTC durum baytı, /test_kline parity, /power_off uyanma, /sleep_device, otomatik gece parlaklığı (%25), DS18B20 85C filtresi, TFT hararet/ikon/sürüm (v1.1 Build 90) ve günlük filtre/grafik/birleştirme/XSS hataları tamamen düzeltildi
+- EEPROM 1024 bayta genişletildi ve dur-kalk flash aşınması kaldırıldı; günlük otomatik yakıt fiyatı ve Mola Hatırlatıcısı kaydı aktif edildi
