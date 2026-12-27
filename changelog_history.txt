@@ -1,3 +1,9 @@
+[Build 91] - 2026-12-27 13:04
+- Web CSS ve JS kodları PROGMEM üzerine taşınıp /app.css ve /app.js olarak önbellekli (24 saat) sunulmaya başlandı; sayfa başına ~14 KB dinamik bellek parçalanması kaldırıldı.
+- Tüm bloklayan K-Line (Kimlik Oku, Arıza Tara/Sil, Bağlantı Testi, Gaz Kelebeği/ECU/Kadran/ABS/Konfor) ve HTTPS (OTA kontrol/geçmiş/hız testi, yakıt fiyatı) işlemleri Core 0 asenkron görev işçisine (/async_job + /async_status) alındı; TFT ekran ve hız ölçümü işlem sırasında donmaz.
+- ESP-IDF otomatik OTA geri alma (rollback) doğrulaması eklendi (15 sn sağlıklı çalışma onayı) ve Sistem Bilgileri sayfasına Boş RAM / OTA Slot göstergesi eklendi.
+- Kalıcı hafıza ham EEPROM'dan ESP32 Preferences (NVS) anahtar-değer depolamaya geçirildi; ilk açılışta eski tüm ayarlar, Wi-Fi ve Trip verileri otomatik ve kayıpsız aktarılır.
+- Mobil uygulama v1.47 (Build 47): MainActivity 5 modüler sınıfa ayrıldı (VersionUtils, NetworkHelper, DeviceDiscoveryManager, LocalDataRepository, AppUpdateManager), Android NSD (mDNS) cihaz keşfi eklendi ve Android 15 (SDK 35) edge-to-edge + modern geri tuşu desteğine geçirildi.
 [Build 90] - 2026-12-27 12:30
 - GALA donanım/kesme/kalibrasyon kodları ve Masaüstü Test Modu tamamen kaldırıldı; hız ve Trip/günlük mesafesi saf K-Line Motor ECU verisine geçirildi (eski Trip 1/2 km otomatik korundu).
 - K-Line sürüşlerinin günlüğe kaydedilmeme (tripLogPulses) ve kopuşta hız donması (klineSpeedValid) hataları düzeltildi.
