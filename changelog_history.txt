@@ -1,4 +1,8 @@
-﻿v1.2 Build 2 (27.12.2026)
+﻿Android v1.58 Build 58 (27.12.2026)
+- Baglanti & Sistem Ayarlari menusune 'Arac Bluetooth Aygitini Sec' ve 'Aygit baglaninca Hotspot ekranini ac' otomasyonu eklendi.
+- Secili Bluetooth aygiti (or. arac teybi) baglandiginda uygulama otomatik tetiklenir ve sizi dogrudan Hotspot (Baglanti Noktasi) ekranina yonlendirir.
+
+v1.2 Build 2 (27.12.2026)
 - Wi-Fi AP baglantisinda INT_WDT cokmesine ve RAM'in 77 KB'a dusmesine yol acan eszamanli NimBLE servisi kaldirildi; Wi-Fi tam kararliligina ve %77 Flash / %17 RAM seviyesine donuldu.
 - Hararet 105C, Trip kalibrasyonu (0.9406), Airbag 3 adimli onay ve detayli forensik cokme raporu aynen korundu.
 
@@ -518,6 +522,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
