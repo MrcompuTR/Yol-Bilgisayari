@@ -1,4 +1,7 @@
-﻿v1.2 Build 13 (27.12.2026)
+﻿v1.2 Build 14 (27.12.2026)
+- 'Voltaji Motor ECU'dan Oku' anahtari Voltaj Kalibrasyonu kutusuna tasindi; aktif edildiginde alttaki donanimsal kalibrasyon alani pasiflesir, kapatildiginda aktif olur.
+
+v1.2 Build 13 (27.12.2026)
 - Arac Ayarlari bolumune secimlik 'Voltaji Motor ECU'dan Oku' anahtari eklendi (varsayilan kapali; kullanici isterse acip kapatabilir).
 
 v1.2 Build 12 (27.12.2026)
@@ -562,6 +565,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
