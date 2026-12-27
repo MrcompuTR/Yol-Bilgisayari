@@ -1,3 +1,5 @@
-Build 86:
-- Araç Kalibrasyon & Ayarlar bilgi metnindeki (0x01) ve teknik ifadeler kaldırıldı
-- K-Line Bağlantı Testi açıklaması kullanıcı dostu sade dille güncellendi
+Build 87:
+- K-Line Bağlantı Testi açılır listesindeki parantez içi teknik etiketler (0x46, 0x17, 0x03, 0x15, KW1281, KWP2000) kaldırıldı
+- Motor ECU bölümündeki Gaz Kelebeği Adaptasyonu ve ECU Öğrenme Sıfırla butonları modern tasarımla yenilendi
+- Ana sayfada Güncel Sürüş Bilgileri kartı Arıza Kodu Tarama kartının üzerine taşındı
+- Kullanım kılavuzu ve bilgi metinlerindeki kalan (DTC) ve (0x46) etiketleri kaldırıldı
