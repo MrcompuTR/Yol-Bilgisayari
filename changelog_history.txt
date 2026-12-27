@@ -1,4 +1,7 @@
-﻿v1.2 Build 20 (27.12.2026)
+﻿Android v1.62 Build 62 (27.12.2026)
+- BLE komut gonderiminde (REBOOT / SETWIFI / RESET) HyperOS uzerinde GATT takilmasini onlemek icin tarama gecici olarak durdurulur, komut yazildiktan sonra otomatik devam eder ve gercek yazma sonucu ust rozette gosterilir.
+
+v1.2 Build 20 (27.12.2026)
 - Wi-Fi+BLE eszamanli GATT baglantisi icin esp_wifi_set_ps(WIFI_PS_MIN_MODEM) eklendi ve GATT istemcisi bagliyken Beacon guncellemesi duraklatilarak REBOOT / SETWIFI komutlarinin kesintisiz ulasmasi saglandi.
 
 v1.2 Build 19 + Android v1.61 (27.12.2026)
@@ -585,6 +588,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
