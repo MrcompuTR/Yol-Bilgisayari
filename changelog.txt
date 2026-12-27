@@ -1,2 +1,3 @@
-﻿v1.2 Build 18 (27.12.2026)
-- Simos 2.1 gercek aku voltaji /vscan ile tespit edilen Grup 005 Hucre 2 (blk[4] * 0.102f) uzerinden okunacak sekilde guncellendi (Bosch/Motronic icin Grup 004 yedegi korundu).
+﻿v1.2 Build 19 + Android v1.61 (27.12.2026)
+- BLE uzerinden gonderilen uzun Wi-Fi adi/sifresinin 20 baytta kesilme sorunu MTU 247 + onayli yazma (WRITE_TYPE_DEFAULT) ve ESP32 tarafinda WiFi.disconnect() + WiFi.begin() ile cozuldu.
+- Bluetooth Canli Panel'e cihazi sifirdan yeniden baslatan 'Cihazi Yeniden Baslat (BLE)' komutu eklendi.
