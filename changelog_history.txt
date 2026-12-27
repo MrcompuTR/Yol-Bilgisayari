@@ -1,3 +1,11 @@
+[Build 92] - 2026-12-27 13:29
+- Gerçek Kalan Menzil ve Otomatik Yakıt Alımı Algılama eklendi (kadran depo litresi okunur; +5 L artışta yakıt alımı otomatik kaydedilir; TFT ve Web'de kalan menzil gösterilir).
+- Sürüş içi Vites & Ekonomik Vites Önerisi (V1-V5 ^/v) ve Mavi Soğuk Motor (< 70°C) göstergesi TFT ekran ve Web'e eklendi.
+- 30 saniyelik Akıllı Kara Kutu (RAM Ring Buffer) eklendi; sert fren, hararet, şarj/voltaj veya yakıt karışım alarmında son 30 sn kayıt altına alınır.
+- Erken Teşhis Anomali Uyarıları güçlendirildi (STFT+LTFT >= ±%15 60 sn uyarısı ve motor çalışırken < 13.2V / > 14.8V 8 sn şarj/konjektör koruması).
+- Çoklu Motor ECU Profili algılama, tek tıkla Otomatik Tam Tarama (Auto-Scan — Airbag 65535 koruması ile hariç), Canlı Ölçüm Blokları (/canli_veriler) grafikleri ve ABS 4 Tekerlek Hızı testi eklendi.
+- Sistem Sağlığı paneli, Ayarlar JSON Dışa/İçe Aktarma, OTA sonrası akıllı yeniden bağlanma ve PWA (/manifest.json + /icon.svg) eklendi.
+- Mobil uygulama v1.48 (Build 48): Wi-Fi kopma tetikleyicili Akıllı Park Konumu (not + yürüyüş rotası), Bakım/Muayene/KM bildirimleri, GPS Rota Haritası (GPX paylaşım), Ana Ekran Widget'ı, Yatay HUD + Cam Yansıtma Modu, Arıza Geçmişi (WhatsApp paylaşım), Yakıt Defteri ve tek dosya Tam Profil Yedekleme eklendi.
 [Build 91] - 2026-12-27 13:04
 - Web CSS ve JS kodları PROGMEM üzerine taşınıp /app.css ve /app.js olarak önbellekli (24 saat) sunulmaya başlandı; sayfa başına ~14 KB dinamik bellek parçalanması kaldırıldı.
 - Tüm bloklayan K-Line (Kimlik Oku, Arıza Tara/Sil, Bağlantı Testi, Gaz Kelebeği/ECU/Kadran/ABS/Konfor) ve HTTPS (OTA kontrol/geçmiş/hız testi, yakıt fiyatı) işlemleri Core 0 asenkron görev işçisine (/async_job + /async_status) alındı; TFT ekran ve hız ölçümü işlem sırasında donmaz.

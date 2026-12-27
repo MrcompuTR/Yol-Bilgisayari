@@ -1,6 +1,8 @@
-Build 91:
-- Web CSS ve JS kodları PROGMEM üzerine taşınıp /app.css ve /app.js olarak önbellekli (24 saat) sunulmaya başlandı; sayfa başına ~14 KB dinamik bellek parçalanması kaldırıldı
-- Tüm bloklayan K-Line (Kimlik Oku, Arıza Tara/Sil, Bağlantı Testi, Gaz Kelebeği/ECU/Kadran/ABS/Konfor) ve HTTPS (OTA kontrol/geçmiş/hız testi, yakıt fiyatı) işlemleri Core 0 asenkron görev işçisine (/async_job + /async_status) alındı; işlem sırasında TFT ekran, hız ve dokunmatik hiç donmaz
-- ESP-IDF otomatik OTA geri alma (rollback) doğrulaması eklendi; yeni yazılım 15 sn sağlıklı çalışınca onaylanır, çökme halinde önceki sürüme otomatik döner (Sistem Bilgileri sayfasına RAM / OTA Slot satırı eklendi)
-- Kalıcı hafıza ham EEPROM adreslerinden ESP32 Preferences (NVS) anahtar-değer depolamaya geçirildi; ilk açılışta eski tüm ayarlar, Wi-Fi bilgileri ve Trip/Motor Saati verileri otomatik ve kayıpsız aktarılır
-- Mobil uygulama v1.47 (Build 47): MainActivity 5 modüler sınıfa ayrıldı (VersionUtils, NetworkHelper, DeviceDiscoveryManager, LocalDataRepository, AppUpdateManager), Android NSD (mDNS) cihaz keşfi eklendi ve Android 15 (SDK 35) edge-to-edge + modern geri tuşu desteğine yükseltildi
+Build 92:
+- Gerçek Kalan Menzil ve Otomatik Yakıt Alımı Algılama eklendi (kadran depo litresi okunur; +5 L artışta yakıt alımı otomatik kaydedilir; TFT ve Web'de kalan menzil gösterilir)
+- Sürüş içi Vites & Ekonomik Vites Önerisi (V1-V5 ^/v) ve Mavi Soğuk Motor (< 70°C) göstergesi TFT ekran ve Web'e eklendi
+- 30 saniyelik Akıllı Kara Kutu (RAM Ring Buffer) eklendi; sert fren, hararet, şarj/voltaj veya yakıt karışım alarmında son 30 sn kayıt altına alınır
+- Erken Teşhis Anomali Uyarıları güçlendirildi (STFT+LTFT >= ±%15 60 sn uyarısı ve motor çalışırken < 13.2V / > 14.8V 8 sn şarj/konjektör koruması)
+- Çoklu Motor ECU Profili algılama, tek tıkla Otomatik Tam Tarama (Auto-Scan — Airbag 65535 koruması ile hariç), Canlı Ölçüm Blokları (/canli_veriler) grafikleri ve ABS 4 Tekerlek Hızı testi eklendi
+- Sistem Sağlığı paneli, Ayarlar JSON Dışa/İçe Aktarma, OTA sonrası akıllı yeniden bağlanma ve PWA (/manifest.json + /icon.svg) eklendi
+- Mobil uygulama v1.48 (Build 48): Wi-Fi kopma tetikleyicili Akıllı Park Konumu (not + yürüyüş rotası), Bakım/Muayene/KM bildirimleri, GPS Rota Haritası (GPX paylaşım), Ana Ekran Widget'ı, Yatay HUD + Cam Yansıtma Modu, Arıza Geçmişi (WhatsApp paylaşım), Yakıt Defteri ve tek dosya Tam Profil Yedekleme eklendi
