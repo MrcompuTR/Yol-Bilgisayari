@@ -1,2 +1,3 @@
-Build 93:
-- Güvenlik güncellemesi: Golf 4 6Q0 909 605 A serisinde yalnızca K-Line bağlantısı (0x15) açmanın bile 65535 bellek hatasını tetikleyebilmesi nedeniyle Airbag (0x15) erişimi hem menülerden hem de düşük seviye K-Line protokol katmanından tamamen kaldırılıp engellendi
+Build 94:
+- Çoklu araç desteği için Airbag ünitesi tekrar eklendi; seçildiğinde büyük kırmızı 65535 uyarı kutusu gösterilir ve Kimlik Oku, Arıza Tara, Arızaları Sil ile Bağlantı Testi öncesinde 3 aşamalı kesin onay (confirmAirbagTriple) sorulur (Oto Tam Tarama Airbag'i atlamaya devam eder)
+- Mobil uygulama v1.49 (Build 49): GPS Rota Takibi artık araca binip cihaza bağlanınca otomatik başlar (kontak kapanıp bağlantı kesilince otomatik kaydeder; istenirse anahtarla kapatılabilir) ve rota boyunca GPS iziyle birlikte Toplam Kilometre (başlangıç→bitiş), Hız (ort/maks), Dış Sıcaklık (başlangıç/bitiş/min/maks), Hararet (ort/maks), Maks Devir, Akü Voltajı (min/maks), Ortalama Tüketim ve Trafik Bekleme verilerini kaydeder; GPX ve WhatsApp özet paylaşımı eklendi
