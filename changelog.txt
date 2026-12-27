@@ -1,2 +1,3 @@
-﻿v1.2 Build 1 (27.12.2026)
-- BLE tarama yanit paketinin 31 bayt sinirini asan isim + telemetri cakismasi duzeltildi (isim ana pakette, 22 baytlik canli telemetri tarama yanitinda gonderiliyor).
+﻿v1.2 Build 2 (27.12.2026)
+- Wi-Fi AP baglantisinda INT_WDT cokmesine ve RAM'in 77 KB'a dusmesine yol acan eszamanli NimBLE servisi kaldirildi; Wi-Fi tam kararliligina ve %77 Flash / %17 RAM seviyesine donuldu.
+- Hararet 105C, Trip kalibrasyonu (0.9406), Airbag 3 adimli onay ve detayli forensik cokme raporu aynen korundu.
