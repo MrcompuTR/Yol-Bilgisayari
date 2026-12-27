@@ -1,4 +1,8 @@
-﻿v1.2 Build 14 (27.12.2026)
+﻿v1.2 Build 15 (27.12.2026)
+- Motor ECU Grup 004 voltaj okumasi tum 0xE7/0xF4 formullerini destekleyecek sekilde duzeltildi ve voltaj kaynagi (Motor ECU / Direnc Bolucu) ekranda gosterilir.
+- ECU Ogrenme Sifirla oncesine VW Login (0x2B: 01283 / 12233) eklendi.
+
+v1.2 Build 14 (27.12.2026)
 - 'Voltaji Motor ECU'dan Oku' anahtari Voltaj Kalibrasyonu kutusuna tasindi; aktif edildiginde alttaki donanimsal kalibrasyon alani pasiflesir, kapatildiginda aktif olur.
 
 v1.2 Build 13 (27.12.2026)
@@ -565,6 +569,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
