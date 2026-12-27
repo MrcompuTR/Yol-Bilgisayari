@@ -1,4 +1,7 @@
-﻿v1.2 Build 4 + Android v1.59 (27.12.2026)
+﻿v1.2 Build 5 (27.12.2026)
+- Ariza kodu tarama ciktisi sadelestirildi: ustte sadece tek satir temiz unite ID'si, altinda sola hizali numarali ariza listesi veya 'Ariza kodu yok.' gosterilir.
+
+v1.2 Build 4 + Android v1.59 (27.12.2026)
 - onWiFiEvent() INT_WDT deadlock cozumu ve 31 bayt BLE paket siniri duzeltmesi birlikte olacak sekilde ESP32 NimBLE Canli Yayin geri eklendi.
 - Android uygulamasinda harici teyp Bluetooth tetikleyicisi kaldirildi ve dogrudan ESP32 BLE Canli Yayin taramasi tekrar aktif edildi.
 
@@ -529,6 +532,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
