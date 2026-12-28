@@ -1,4 +1,9 @@
-﻿Android v1.66 Build 66 (28.12.2026)
+﻿v1.2 Build 21 + Android v1.67 (28.12.2026)
+- ESP32 /data yanitina aktif yakit fiyati (activeFuelPrice) ve yakit tipi (LPG/Benzin/Dizel) eklendi.
+- Android GPS rota kartlarinda Dis Sicaklik diger kartlarla ayni tek satir yukseklige getirildi.
+- Ort. Tuketim yanina yolculuk anindaki sabit yakit fiyatiyla hesaplanan ve sonradan degismeyen TL maliyeti eklendi.
+
+Android v1.66 Build 66 (28.12.2026)
 - GPS rota kartlarinda Dis Sicaklik ve Aku Voltaji kutulari digerleri gibi kompakt tek sutun boyutuna getirildi (4 satir x 2 sutun simetrik duzen).
 - Uydu harita onizlemeleri sabitlendi; haritaya dokununca teyit alarak baslangic-bitis rotasini Google Haritalar'da navigasyon olarak acar.
 - Rota silme islemine Android yerel onay (teyit) penceresi eklendi.
@@ -606,6 +611,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
