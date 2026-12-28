@@ -1,3 +1,3 @@
-﻿Android v1.1 Build 82 (28.12.2026)
-- Acik tema kontrast duzeltmesi: sol menu tum baslik, satir, ok ve ayraç renkleri acik/koyu temaya gore dinamik guncellenir.
-- Arac plaka kutusu (.plate) acik temada ters donmeden beyaz/koyu yazi ile korunur.
+﻿Android v1.1 Build 83 (28.12.2026)
+- 'Aracim Nerede?', 'Baglanti & Sistem Ayarlari' ve 'Yedekten Geri Yukle' pencereleri hem Acik hem Koyu temaya tam uyumlu hale getirildi.
+- 'Aracim Nerede?' penceresindeki gri baslik/alt cubuk kaldirildi; uydu haritasi baslangic zoomu 17 olarak dengelendi.
