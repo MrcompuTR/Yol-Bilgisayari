@@ -1,2 +1,2 @@
-﻿Android v1.75 Build 75 (28.12.2026)
-- Acilan sol menunun ust ic boslugu 56dp olarak artirildi; hamburger butonu artik 'VOLKSWAGEN • GOLF 4 / Yol Bilgisayari' basliginin uzerine binmez.
+﻿Android v1.76 Build 76 (28.12.2026)
+- Baglanti & Sistem Ayarlari penceresi uygulama tasarimiyla uyumlu olarak yenilendi: durum karti, ayar anahtari karti, yan yana gecisli Wi-Fi/Hotspot butonlari ve modern Kapat butonu eklendi.
