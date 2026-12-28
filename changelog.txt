@@ -1,1 +1,1 @@
-﻿v1.1 (Build 93) - BLE komut durum temizligi duzeltildi (ardisik komutlarda kilitlenme ve durum mesaji ezilmesi giderildi). Trip 1/2, Yeniden Baslat ve Wi-Fi/Hotspot kaydi icin uygulama temasiyla uyumlu onay menusu eklendi.
+﻿Android v1.1 (Build 94) + Wear OS v1.1 (Build 5) - Telefondan Galaxy Watch 7'ye Wear Data Layer otomatik senkronizasyon eklendi (Muayene, Sigorta, Bakim, Kalan Menzil, Motor Saati artik elle degil otomatik esitlenir).

@@ -1,1 +1,1 @@
-﻿v1.1 (Build 4) - OTA cache-buster (?t=), Kalan Menzil, Araca Canli Mesafe, Muayene/Sigorta/Bakim kalan gun kartlari, Buzlanma/Hiz Limiti titresim uyarilari, Hizli Kart (Tile) ve Kadran Bileseni (Complication) eklendi.
+﻿v1.1 (Build 5) - Telefondan otomatik senkronizasyon (Muayene, Sigorta, Bakim, Kalan Menzil, Motor Saati salt okunur kartlar). Elle tarih/menzil girisi kaldirildi.
