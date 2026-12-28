@@ -1,4 +1,5 @@
-﻿ESP32 v1.2 (Build 23) - BLE Trip 1/2 sifirlama komutlarina anlik TFT yenileme (lastTripDisplay=-1), ekran bildirimi ve anlik BLE beacon guncellemesi eklendi.
+﻿v1.1 (Build 93) - BLE komut durum temizligi duzeltildi (ardisik komutlarda kilitlenme ve durum mesaji ezilmesi giderildi). Trip 1/2, Yeniden Baslat ve Wi-Fi/Hotspot kaydi icin uygulama temasiyla uyumlu onay menusu eklendi.
+ESP32 v1.2 (Build 23) - BLE Trip 1/2 sifirlama komutlarina anlik TFT yenileme (lastTripDisplay=-1), ekran bildirimi ve anlik BLE beacon guncellemesi eklendi.
 ESP32 v1.2 (Build 22) + Android v1.1 (Build 92) - Trip sayaci 1:1 K-Line hizina alindi (22.3->23.7 km vs kadran 23.5 km). BLE REBOOT/SETWIFI icin eslestirme engeli kaldirildi, arka plan tarayici cakismasi giderildi ve gercek teslim onayi Toast bildirimleri eklendi.
 v1.1 (Build 91) - Bluetooth komut iletimi (REBOOT, SETWIFI, WIFI_ON, RESET_T1/T2) duzeltildi: GATT kuyruk cakismasi giderildi, sirali MTU 247 + onCharacteristicWrite onayi + zaman asimi eklendi.
 v1.1 (Build 90) - Widget Canli butonu duzeltildi: ESP32 Wi-Fi ag baglama, hizli 800ms baglanti kontrolu, Wi-Fi yoksa aninda Bluetooth Canli Panel ve aktif tarama.
@@ -688,6 +689,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 

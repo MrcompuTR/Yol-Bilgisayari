@@ -1,1 +1,1 @@
-﻿ESP32 v1.2 (Build 23) - BLE Trip 1/2 sifirlama komutlarina anlik TFT yenileme (lastTripDisplay=-1), ekran bildirimi ve anlik BLE beacon guncellemesi eklendi.
+﻿v1.1 (Build 93) - BLE komut durum temizligi duzeltildi (ardisik komutlarda kilitlenme ve durum mesaji ezilmesi giderildi). Trip 1/2, Yeniden Baslat ve Wi-Fi/Hotspot kaydi icin uygulama temasiyla uyumlu onay menusu eklendi.
