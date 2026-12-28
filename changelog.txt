@@ -1,2 +1,3 @@
-﻿Android v1.76 Build 76 (28.12.2026)
-- Baglanti & Sistem Ayarlari penceresi uygulama tasarimiyla uyumlu olarak yenilendi: durum karti, ayar anahtari karti, yan yana gecisli Wi-Fi/Hotspot butonlari ve modern Kapat butonu eklendi.
+﻿Android v1.77 Build 77 (28.12.2026)
+- 'Yedekten Geri Yukle' ekrani uygulama tasarimiyla uyumlu modern kartli listeye donusturuldu.
+- Her yedek seciminde dosya adi, boyut ve hedef cihaz bilgisiyle onay (teyit) penceresi acilir; onay verilmeden yukleme yapilmaz.
