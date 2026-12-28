@@ -1,2 +1,2 @@
-﻿Android v1.73 Build 73 (28.12.2026)
-- Uygulama ici APK guncellemesine canli ilerleme penceresi (% ve MB), HTTP yonlendirme destegi, dahili onbellek kurulumu (ClipData + FileProvider) ve acik hata diyaloglari eklendi.
+﻿Android v1.74 Build 74 (28.12.2026)
+- Sol ustteki hamburger menu butonu koyu cerceveli modern arka plana alindi ve icerik icin 46dp ust bosluk ayrilarak yazilarin buton altinda kalmasi onlendi.
