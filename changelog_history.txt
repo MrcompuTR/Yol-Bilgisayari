@@ -1,4 +1,8 @@
-﻿Android v1.1 Build 81 (28.12.2026)
+﻿Android v1.1 Build 82 (28.12.2026)
+- Acik tema kontrast duzeltmesi: sol menu tum baslik, satir, ok ve ayraç renkleri acik/koyu temaya gore dinamik guncellenir.
+- Arac plaka kutusu (.plate) acik temada ters donmeden beyaz/koyu yazi ile korunur.
+
+Android v1.1 Build 81 (28.12.2026)
 - Sol menunun sag ust kosesine Ay/Gunes simgeli Koyu/Acik Tema gecis anahtari eklendi.
 - Secilen tema kalici olarak kaydedilir ve tum ekranlarda (arac fotograflari ile uydu haritalari dogal renklerinde korunarak) aninda uygulanir.
 
@@ -664,6 +668,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
