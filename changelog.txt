@@ -1,2 +1,2 @@
-﻿Android v1.74 Build 74 (28.12.2026)
-- Sol ustteki hamburger menu butonu koyu cerceveli modern arka plana alindi ve icerik icin 46dp ust bosluk ayrilarak yazilarin buton altinda kalmasi onlendi.
+﻿Android v1.75 Build 75 (28.12.2026)
+- Acilan sol menunun ust ic boslugu 56dp olarak artirildi; hamburger butonu artik 'VOLKSWAGEN • GOLF 4 / Yol Bilgisayari' basliginin uzerine binmez.
