@@ -1,1 +1,1 @@
-﻿ESP32 v1.2 (Build 22) + Android v1.1 (Build 92) - Trip sayaci 1:1 K-Line hizina alindi (22.3->23.7 km vs kadran 23.5 km). BLE REBOOT/SETWIFI icin eslestirme engeli kaldirildi, arka plan tarayici cakismasi giderildi ve gercek teslim onayi Toast bildirimleri eklendi.
+﻿ESP32 v1.2 (Build 23) - BLE Trip 1/2 sifirlama komutlarina anlik TFT yenileme (lastTripDisplay=-1), ekran bildirimi ve anlik BLE beacon guncellemesi eklendi.
