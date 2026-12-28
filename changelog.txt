@@ -1,1 +1,1 @@
-﻿v1.1 (Build 86) - Yeni modern ana ekran widget tasarimi (koyu/acik tema uyumlu, plaka rozeti, canli durum, kalan menzil, motor saati, muayene sayaci ve tek tikla Park/Rota/HUD/Canli kisayollari).
+﻿v1.1 (Build 87) - Widget guncellendi: tarih/saatli Son Senkronizasyon, Muayene/Sigorta/Motor Calisma Saati/Periyodik Bakim kalan sureleri, HUD yerine Surus Gunlugu ve Canli butonunda Wi-Fi/Hotspot oncelikli otomatik acilis.
