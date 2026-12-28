@@ -1,4 +1,4 @@
-﻿Android v1.65 Build 65 (28.12.2026)
-- GPS rota kaydina minimum 100 metre siniri eklendi (100 m altindaki kisa kayitlar saklanmaz).
-- Kaydedilen GPS rotalari artik karanlik SVG yerine uydu gorunumlu harita (Google Hybrid / Leaflet) uzerinde gosterilir.
-- Rota kartlarindan 'Toplam KM' kaldirilip 'Yolculuk Mesafesi & Suresi' eklendi; Dis Sicaklik (Baslangic/Bitis/Min/Maks), Maks. Motor Devri, Aku Voltaji (Min/Maks), Ort. Yakit Tuketimi ve Rolanti (Bekleme) Orani ayri ve net etiketlerle duzenlendi.
+﻿Android v1.66 Build 66 (28.12.2026)
+- GPS rota kartlarinda Dis Sicaklik ve Aku Voltaji kutulari digerleri gibi kompakt tek sutun boyutuna getirildi (4 satir x 2 sutun simetrik duzen).
+- Uydu harita onizlemeleri sabitlendi; haritaya dokununca teyit alarak baslangic-bitis rotasini Google Haritalar'da navigasyon olarak acar.
+- Rota silme islemine Android yerel onay (teyit) penceresi eklendi.
