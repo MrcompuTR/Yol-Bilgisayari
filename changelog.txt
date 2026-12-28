@@ -1,1 +1,1 @@
-﻿v1.1 (Build 88) - Widgete mini park saati/mesafe satiri (tek tikla Araca Git yuruyus navigasyonu), Kalan Menzil icinde aktif yakit rozeti (LPG/Benzin) ve Aylik Harcama / Aylik Yakit kartlari eklendi.
+﻿v1.1 (Build 89) - Widget sade ve simetrik 4x2 kart duzenine alindi (Aku Voltaji, Dis Sicaklik ve Son Park kaldirildi; Muayene/Sigorta/Periyodik Bakim/Motor Calisma Saati kartlara tasindi) ve widget kisayollarinda acik kalan Park penceresi sorunu duzeltildi.

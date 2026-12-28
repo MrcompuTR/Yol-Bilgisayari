@@ -1,4 +1,5 @@
-﻿v1.1 (Build 88) - Widgete mini park saati/mesafe satiri (tek tikla Araca Git yuruyus navigasyonu), Kalan Menzil icinde aktif yakit rozeti (LPG/Benzin) ve Aylik Harcama / Aylik Yakit kartlari eklendi.
+﻿v1.1 (Build 89) - Widget sade ve simetrik 4x2 kart duzenine alindi (Aku Voltaji, Dis Sicaklik ve Son Park kaldirildi; Muayene/Sigorta/Periyodik Bakim/Motor Calisma Saati kartlara tasindi) ve widget kisayollarinda acik kalan Park penceresi sorunu duzeltildi.
+v1.1 (Build 88) - Widgete mini park saati/mesafe satiri (tek tikla Araca Git yuruyus navigasyonu), Kalan Menzil icinde aktif yakit rozeti (LPG/Benzin) ve Aylik Harcama / Aylik Yakit kartlari eklendi.
 v1.1 (Build 87) - Widget guncellendi: tarih/saatli Son Senkronizasyon, Muayene/Sigorta/Motor Calisma Saati/Periyodik Bakim kalan sureleri, HUD yerine Surus Gunlugu ve Canli butonunda Wi-Fi/Hotspot oncelikli otomatik acilis.
 v1.1 (Build 86) - Yeni modern ana ekran widget tasarimi (koyu/acik tema uyumlu, plaka rozeti, canli durum, kalan menzil, motor saati, muayene sayaci ve tek tikla Park/Rota/HUD/Canli kisayollari).
 Android v1.1 Build 85 (28.12.2026)
@@ -683,6 +684,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
