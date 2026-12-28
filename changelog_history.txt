@@ -1,4 +1,5 @@
-﻿v1.1 (Build 90) - Widget Canli butonu duzeltildi: ESP32 Wi-Fi ag baglama, hizli 800ms baglanti kontrolu, Wi-Fi yoksa aninda Bluetooth Canli Panel ve aktif tarama.
+﻿v1.1 (Build 91) - Bluetooth komut iletimi (REBOOT, SETWIFI, WIFI_ON, RESET_T1/T2) duzeltildi: GATT kuyruk cakismasi giderildi, sirali MTU 247 + onCharacteristicWrite onayi + zaman asimi eklendi.
+v1.1 (Build 90) - Widget Canli butonu duzeltildi: ESP32 Wi-Fi ag baglama, hizli 800ms baglanti kontrolu, Wi-Fi yoksa aninda Bluetooth Canli Panel ve aktif tarama.
 v1.1 (Build 89) - Widget sade ve simetrik 4x2 kart duzenine alindi (Aku Voltaji, Dis Sicaklik ve Son Park kaldirildi; Muayene/Sigorta/Periyodik Bakim/Motor Calisma Saati kartlara tasindi) ve widget kisayollarinda acik kalan Park penceresi sorunu duzeltildi.
 v1.1 (Build 88) - Widgete mini park saati/mesafe satiri (tek tikla Araca Git yuruyus navigasyonu), Kalan Menzil icinde aktif yakit rozeti (LPG/Benzin) ve Aylik Harcama / Aylik Yakit kartlari eklendi.
 v1.1 (Build 87) - Widget guncellendi: tarih/saatli Son Senkronizasyon, Muayene/Sigorta/Motor Calisma Saati/Periyodik Bakim kalan sureleri, HUD yerine Surus Gunlugu ve Canli butonunda Wi-Fi/Hotspot oncelikli otomatik acilis.
@@ -685,6 +686,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 

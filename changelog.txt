@@ -1,1 +1,1 @@
-﻿v1.1 (Build 90) - Widget Canli butonu duzeltildi: ESP32 Wi-Fi ag baglama, hizli 800ms baglanti kontrolu, Wi-Fi yoksa aninda Bluetooth Canli Panel ve aktif tarama.
+﻿v1.1 (Build 91) - Bluetooth komut iletimi (REBOOT, SETWIFI, WIFI_ON, RESET_T1/T2) duzeltildi: GATT kuyruk cakismasi giderildi, sirali MTU 247 + onCharacteristicWrite onayi + zaman asimi eklendi.
