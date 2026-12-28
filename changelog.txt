@@ -1,1 +1,1 @@
-﻿v1.1 (Build 89) - Widget sade ve simetrik 4x2 kart duzenine alindi (Aku Voltaji, Dis Sicaklik ve Son Park kaldirildi; Muayene/Sigorta/Periyodik Bakim/Motor Calisma Saati kartlara tasindi) ve widget kisayollarinda acik kalan Park penceresi sorunu duzeltildi.
+﻿v1.1 (Build 90) - Widget Canli butonu duzeltildi: ESP32 Wi-Fi ag baglama, hizli 800ms baglanti kontrolu, Wi-Fi yoksa aninda Bluetooth Canli Panel ve aktif tarama.
