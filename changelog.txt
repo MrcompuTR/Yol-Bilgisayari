@@ -1,3 +1,3 @@
-﻿Android v1.78 Build 78 (28.12.2026)
-- 'Yedekten Geri Yukle' ve 'Baglanti & Sistem Ayarlari' baslik bolumlerindeki farkli gri arka plan kaldirildi; tum pencere tek parca yuvarlatilmis koyu tema (#0F172A) oldu.
-- Uygulama Guncellemesi ve indirme ilerleme pencereleri de ayni modern koyu tasarimla yenilendi.
+﻿Android v1.1 Build 79 (28.12.2026)
+- Yedekten Geri Yukle, Baglanti & Sistem Ayarlari ve Uygulama Guncellemesi pencerelerine 22dp yan bosluk (InsetDrawable) eklenerek eski ideal genislik korundu; tek parca koyu renk duzenlendi.
+- Uygulama surum numarasi 'v1.1 (Build 79)' bicimine duzeltildi (sonraki guncellemelerde v1.1 Build 80...99 -> v1.2 Build 1).
