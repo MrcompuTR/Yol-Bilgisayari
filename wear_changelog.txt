@@ -1,1 +1,1 @@
-﻿v1.1 (Build 6) - Uygulama adi 'Yol Bilgisayari' yapildi. Kalan Menzil, Motor Saati ve Toplam KM dogrudan ESP32'den okunur. Muayene/Sigorta/Bakim tarihleri saat uzerinden elle girilebilir.
+﻿v1.1 (Build 7) - Saat OTA indirme/kurulum kararliligi duzeltildi (temp->rename, Accept-Encoding:identity, fsync, APK boyut/butunluk dogrulamasi ve 250ms kurulum gecikmesi).
