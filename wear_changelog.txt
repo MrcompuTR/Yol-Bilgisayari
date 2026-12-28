@@ -1,1 +1,1 @@
-﻿v1.1 (Build 7) - Saat OTA indirme/kurulum kararliligi duzeltildi (temp->rename, Accept-Encoding:identity, fsync, APK boyut/butunluk dogrulamasi ve 250ms kurulum gecikmesi).
+﻿v1.1 (Build 8) - Park konumu alma duzeltildi: FUSED -> NETWORK -> GPS -> PASSIVE coklu saglayici yedegi ve kapali konum servisi uyarisi eklendi.
