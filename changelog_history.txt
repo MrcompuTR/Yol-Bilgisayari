@@ -1,4 +1,8 @@
-﻿Android v1.1 Build 80 (28.12.2026)
+﻿Android v1.1 Build 81 (28.12.2026)
+- Sol menunun sag ust kosesine Ay/Gunes simgeli Koyu/Acik Tema gecis anahtari eklendi.
+- Secilen tema kalici olarak kaydedilir ve tum ekranlarda (arac fotograflari ile uydu haritalari dogal renklerinde korunarak) aninda uygulanir.
+
+Android v1.1 Build 80 (28.12.2026)
 - Ana ekranda geri tusuna basildiginda kazara cikisi onlemek icin 'Cikmak icin tekrar geri basin' cift basma onayi eklendi (2 sn).
 - Aracim, GPS Rotalari, Surus Gunlugu, Kilavuz ve Bluetooth Panel sayfalarindaki fazla ust bosluk (56px -> 10-12px) kaldirilarak icerikler hamburger menuye ideal mesafeye yaklastirildi.
 
@@ -660,6 +664,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
