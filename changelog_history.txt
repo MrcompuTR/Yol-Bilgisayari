@@ -1,4 +1,10 @@
-﻿Android v1.69 Build 69 (28.12.2026)
+﻿Android v1.70 Build 70 (28.12.2026)
+- 'Ariza & Not' sekmesi 'Tarama Gecmisi' olarak guncellendi.
+- 'Temizle' butonu 'Tumunu Sil' oldu ve onay penceresi eklendi; ayrica her tarama kaydina onayli tekil 'Sil' butonu eklendi.
+- 'Usta / WhatsApp Paylas' butonu 'Paylas' olarak kisaltildi.
+- 'Hizli Parca & Notlar' ve parantezsiz 'Profil Yedekleme' kartlari 'Arac' sekmesi altina tasindi.
+
+Android v1.69 Build 69 (28.12.2026)
 - 'Yolculuk Bekleme Orani' basligindaki parantezli bolum kaldirildi.
 - Yuzdelik bekleme verisinin yanina '- 7 dakika' / '- 1 saat 50 dakika' biciminde sure eklendi (hem kartta hem paylasim ozetinde).
 
@@ -620,6 +626,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
