@@ -1,2 +1,2 @@
-﻿Android v1.72 Build 72 (28.12.2026)
-- Aracim ekranindaki 'Son Aku Voltaji' ve 'Dis Sicaklik' kartlari kaldirildi; yerlerine 'Yakit Ortalamasi', 'Aylik Yakit Gideri' ve tam genislik 'Kalan Menzil' (km + parantez icinde litre) kartlari eklendi.
+﻿Android v1.73 Build 73 (28.12.2026)
+- Uygulama ici APK guncellemesine canli ilerleme penceresi (% ve MB), HTTP yonlendirme destegi, dahili onbellek kurulumu (ClipData + FileProvider) ve acik hata diyaloglari eklendi.
