@@ -1,2 +1,2 @@
-﻿Android v1.71 Build 71 (28.12.2026)
-- Alt satira kayan 'Tarama Gecmisi' sekme adi 'Taramalar' olarak kisaltildi.
+﻿Android v1.72 Build 72 (28.12.2026)
+- Aracim ekranindaki 'Son Aku Voltaji' ve 'Dis Sicaklik' kartlari kaldirildi; yerlerine 'Yakit Ortalamasi', 'Aylik Yakit Gideri' ve tam genislik 'Kalan Menzil' (km + parantez icinde litre) kartlari eklendi.
