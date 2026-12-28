@@ -1,4 +1,8 @@
-﻿Android v1.62 Build 62 (27.12.2026)
+﻿Android v1.63 Build 63 (28.12.2026)
+- Otomatik Hotspot acma ozelligi artik once baglanti noktasinin acik olup olmadigini kontrol eder; yalnizca kapaliysa Hotspot ekranini acar.
+- 'Aracim Nerede?' park konumu penceresine uydu gorunumlu kucuk harita, haritaya dokunup pin ekleyerek 'Park Konumunu Degistir' ozelligi, park saati, 'Araca Git' (Google Haritalar yuruyus navigasyonu) ve park notu kaydetme eklendi.
+
+Android v1.62 Build 62 (27.12.2026)
 - BLE komut gonderiminde (REBOOT / SETWIFI / RESET) HyperOS uzerinde GATT takilmasini onlemek icin tarama gecici olarak durdurulur, komut yazildiktan sonra otomatik devam eder ve gercek yazma sonucu ust rozette gosterilir.
 
 v1.2 Build 20 (27.12.2026)
@@ -588,6 +592,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
