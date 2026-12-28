@@ -1,3 +1,3 @@
-﻿Android v1.1 Build 84 (28.12.2026)
-- Kullanim Kilavuzu ekraninda acik temada kenarlarda olusan koyu cerceve (varsayilan body margin) kaldirildi.
-- 'Yedekten Geri Yukle' icindeki 'Kapat' butonu Acik/Koyu tema renkleriyle uyumlu hale getirildi.
+﻿Android v1.1 Build 85 (28.12.2026)
+- Uygulama kapaliyken bile araca binildiginde ESP32 BLE yayinini yakalayan arka plan servisi (BleBackgroundService) eklendi; GPS rota kaydi ve park konumu otomatik calisir.
+- Sol menu sag ust kosesindeki tema anahtarinin yanina bildirim ve arka plan izleme ac/kapa butonu (Zil) eklendi.
