@@ -1,4 +1,4 @@
-﻿v1.2 Build 21 + Android v1.67 (28.12.2026)
-- ESP32 /data yanitina aktif yakit fiyati (activeFuelPrice) ve yakit tipi (LPG/Benzin/Dizel) eklendi.
-- Android GPS rota kartlarinda Dis Sicaklik diger kartlarla ayni tek satir yukseklige getirildi.
-- Ort. Tuketim yanina yolculuk anindaki sabit yakit fiyatiyla hesaplanan ve sonradan degismeyen TL maliyeti eklendi.
+﻿Android v1.68 Build 68 (28.12.2026)
+- GPS rota kartinda Dis Sicaklik etiketi 'Dis Sicaklik (Bas. / Bit. / Min / Maks)' olarak guncellendi.
+- 'Rolanti (Bekleme)' basligi 'Yolculuk Bekleme Orani (Trafik / Rolanti)' olarak guncellendi.
+- 'Ozeti Paylas' metni tabloda gorunen tum verilerle birebir eslestirildi.
