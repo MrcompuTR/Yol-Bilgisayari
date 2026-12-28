@@ -1,3 +1,1 @@
-﻿Android v1.1 Build 85 (28.12.2026)
-- Uygulama kapaliyken bile araca binildiginde ESP32 BLE yayinini yakalayan arka plan servisi (BleBackgroundService) eklendi; GPS rota kaydi ve park konumu otomatik calisir.
-- Sol menu sag ust kosesindeki tema anahtarinin yanina bildirim ve arka plan izleme ac/kapa butonu (Zil) eklendi.
+﻿v1.1 (Build 86) - Yeni modern ana ekran widget tasarimi (koyu/acik tema uyumlu, plaka rozeti, canli durum, kalan menzil, motor saati, muayene sayaci ve tek tikla Park/Rota/HUD/Canli kisayollari).
