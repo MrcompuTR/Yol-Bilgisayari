@@ -1,4 +1,8 @@
-﻿Android v1.77 Build 77 (28.12.2026)
+﻿Android v1.78 Build 78 (28.12.2026)
+- 'Yedekten Geri Yukle' ve 'Baglanti & Sistem Ayarlari' baslik bolumlerindeki farkli gri arka plan kaldirildi; tum pencere tek parca yuvarlatilmis koyu tema (#0F172A) oldu.
+- Uygulama Guncellemesi ve indirme ilerleme pencereleri de ayni modern koyu tasarimla yenilendi.
+
+Android v1.77 Build 77 (28.12.2026)
 - 'Yedekten Geri Yukle' ekrani uygulama tasarimiyla uyumlu modern kartli listeye donusturuldu.
 - Her yedek seciminde dosya adi, boyut ve hedef cihaz bilgisiyle onay (teyit) penceresi acilir; onay verilmeden yukleme yapilmaz.
 
@@ -648,6 +652,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
