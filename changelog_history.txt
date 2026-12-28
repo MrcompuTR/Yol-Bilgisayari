@@ -1,4 +1,8 @@
-﻿Android v1.1 Build 79 (28.12.2026)
+﻿Android v1.1 Build 80 (28.12.2026)
+- Ana ekranda geri tusuna basildiginda kazara cikisi onlemek icin 'Cikmak icin tekrar geri basin' cift basma onayi eklendi (2 sn).
+- Aracim, GPS Rotalari, Surus Gunlugu, Kilavuz ve Bluetooth Panel sayfalarindaki fazla ust bosluk (56px -> 10-12px) kaldirilarak icerikler hamburger menuye ideal mesafeye yaklastirildi.
+
+Android v1.1 Build 79 (28.12.2026)
 - Yedekten Geri Yukle, Baglanti & Sistem Ayarlari ve Uygulama Guncellemesi pencerelerine 22dp yan bosluk (InsetDrawable) eklenerek eski ideal genislik korundu; tek parca koyu renk duzenlendi.
 - Uygulama surum numarasi 'v1.1 (Build 79)' bicimine duzeltildi (sonraki guncellemelerde v1.1 Build 80...99 -> v1.2 Build 1).
 
@@ -656,6 +660,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
