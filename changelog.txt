@@ -1,5 +1,2 @@
-﻿Android v1.70 Build 70 (28.12.2026)
-- 'Ariza & Not' sekmesi 'Tarama Gecmisi' olarak guncellendi.
-- 'Temizle' butonu 'Tumunu Sil' oldu ve onay penceresi eklendi; ayrica her tarama kaydina onayli tekil 'Sil' butonu eklendi.
-- 'Usta / WhatsApp Paylas' butonu 'Paylas' olarak kisaltildi.
-- 'Hizli Parca & Notlar' ve parantezsiz 'Profil Yedekleme' kartlari 'Arac' sekmesi altina tasindi.
+﻿Android v1.71 Build 71 (28.12.2026)
+- Alt satira kayan 'Tarama Gecmisi' sekme adi 'Taramalar' olarak kisaltildi.
