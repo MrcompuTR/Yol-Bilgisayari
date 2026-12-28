@@ -1,4 +1,8 @@
-﻿Android v1.68 Build 68 (28.12.2026)
+﻿Android v1.69 Build 69 (28.12.2026)
+- 'Yolculuk Bekleme Orani' basligindaki parantezli bolum kaldirildi.
+- Yuzdelik bekleme verisinin yanina '- 7 dakika' / '- 1 saat 50 dakika' biciminde sure eklendi (hem kartta hem paylasim ozetinde).
+
+Android v1.68 Build 68 (28.12.2026)
 - GPS rota kartinda Dis Sicaklik etiketi 'Dis Sicaklik (Bas. / Bit. / Min / Maks)' olarak guncellendi.
 - 'Rolanti (Bekleme)' basligi 'Yolculuk Bekleme Orani (Trafik / Rolanti)' olarak guncellendi.
 - 'Ozeti Paylas' metni tabloda gorunen tum verilerle birebir eslestirildi.
@@ -616,6 +620,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
