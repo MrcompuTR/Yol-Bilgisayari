@@ -1,4 +1,8 @@
-﻿Android v1.1 Build 83 (28.12.2026)
+﻿Android v1.1 Build 84 (28.12.2026)
+- Kullanim Kilavuzu ekraninda acik temada kenarlarda olusan koyu cerceve (varsayilan body margin) kaldirildi.
+- 'Yedekten Geri Yukle' icindeki 'Kapat' butonu Acik/Koyu tema renkleriyle uyumlu hale getirildi.
+
+Android v1.1 Build 83 (28.12.2026)
 - 'Aracim Nerede?', 'Baglanti & Sistem Ayarlari' ve 'Yedekten Geri Yukle' pencereleri hem Acik hem Koyu temaya tam uyumlu hale getirildi.
 - 'Aracim Nerede?' penceresindeki gri baslik/alt cubuk kaldirildi; uydu haritasi baslangic zoomu 17 olarak dengelendi.
 
@@ -672,6 +676,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 
