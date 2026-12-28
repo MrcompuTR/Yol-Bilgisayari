@@ -1,3 +1,4 @@
-﻿Android v1.64 Build 64 (28.12.2026)
-- Park konumu haritasinin sag ust kosesine tek dokunusla mevcut GPS konumunu isaretleyen 'Konumum' butonu eklendi.
-- 'Araca Git' butonundaki parantezli aciklama kaldirildi; 'Araca Git' ve 'Notu Kaydet' butonlari yan yana daha kucuk ve modern yuvarlatilmis tasarima gecirildi.
+﻿Android v1.65 Build 65 (28.12.2026)
+- GPS rota kaydina minimum 100 metre siniri eklendi (100 m altindaki kisa kayitlar saklanmaz).
+- Kaydedilen GPS rotalari artik karanlik SVG yerine uydu gorunumlu harita (Google Hybrid / Leaflet) uzerinde gosterilir.
+- Rota kartlarindan 'Toplam KM' kaldirilip 'Yolculuk Mesafesi & Suresi' eklendi; Dis Sicaklik (Baslangic/Bitis/Min/Maks), Maks. Motor Devri, Aku Voltaji (Min/Maks), Ort. Yakit Tuketimi ve Rolanti (Bekleme) Orani ayri ve net etiketlerle duzenlendi.
