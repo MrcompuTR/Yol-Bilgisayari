@@ -1,1 +1,1 @@
-﻿v1.1 (Build 2) - GitHub OTA otomatik guncelleme kontrolu (onayli indirme/kurulum) ve BLE kopunca otomatik park konumu kaydetme + Araca Git yuruyus navigasyonu eklendi.
+﻿v1.1 (Build 3) - Sunucu uzerinden OTA guncelleme testi.
