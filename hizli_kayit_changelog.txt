@@ -1,1 +1,1 @@
-﻿v1.1 (Build 2) - GitHub OTA otomatik guncelleme eklendi (?t= cache-buster, temp->rename, APK butunluk dogrulamasi ve 250ms kurulum gecikmesi).
+﻿v1.1 (Build 3) - Bluetooth (Wearable Data Layer) uzerinden telefona otomatik ses kaydi senkronizasyonu eklendi.
