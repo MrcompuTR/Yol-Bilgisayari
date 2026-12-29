@@ -1,1 +1,1 @@
-﻿v1.1 (Build 8) - Park konumu alma duzeltildi: FUSED -> NETWORK -> GPS -> PASSIVE coklu saglayici yedegi ve kapali konum servisi uyarisi eklendi.
+﻿v1.1 (Build 9) - 'Ekran Acik: Kapali/Acik' anahtari eklendi (varsayilan kapali, pil dostu). Ekran uyudugunda BLE baglantisi acik tutulur, kol kaldirilinca veriler aninda hazir olur.
