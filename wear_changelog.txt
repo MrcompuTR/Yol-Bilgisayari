@@ -1,1 +1,1 @@
-v1.1 (Build 13) - Indirme surerken Guncelleme Kontrol butonuna tekrar basildiginda kaldigi yuzdeden canli indirme ekrani acilir.
+v1.1 (Build 14) - Parki Simdi Kaydet butonuna onay penceresi eklendi; OTA indirme/kurulum bitene kadar ekranin kapanmasi engellendi.
