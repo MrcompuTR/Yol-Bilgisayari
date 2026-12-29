@@ -1,1 +1,1 @@
-﻿ESP32 v1.2 (Build 29) + Telefon v1.1 (Build 96) + Saat v1.1 (Build 12) - Tum BLE komutlari (REBOOT, SETWIFI, WIFI_ON/OFF, RESET_T1/T2) 6 haneli PIN (AUTH|PIN|CMD) + 5 hatali denemede 30 sn kilit + cihaz MAC kilidi ile korundu.
+v1.1 (Build 97) - Guncelleme kontrol hatasi (UTF-8 BOM NumberFormatException) duzeltildi; tum surum dosyalari BOM'suz UTF-8 olarak guncellendi.

@@ -1,4 +1,5 @@
-﻿ESP32 v1.2 (Build 29) + Telefon v1.1 (Build 96) + Saat v1.1 (Build 12) - Tum BLE komutlari (REBOOT, SETWIFI, WIFI_ON/OFF, RESET_T1/T2) 6 haneli PIN (AUTH|PIN|CMD) + 5 hatali denemede 30 sn kilit + cihaz MAC kilidi ile korundu.
+v1.1 (Build 97) - Guncelleme kontrol hatasi (UTF-8 BOM NumberFormatException) duzeltildi; tum surum dosyalari BOM'suz UTF-8 olarak guncellendi.
+ESP32 v1.2 (Build 29) + Telefon v1.1 (Build 96) + Saat v1.1 (Build 12) - Tum BLE komutlari (REBOOT, SETWIFI, WIFI_ON/OFF, RESET_T1/T2) 6 haneli PIN (AUTH|PIN|CMD) + 5 hatali denemede 30 sn kilit + cihaz MAC kilidi ile korundu.
 ESP32 v1.2 (Build 28) - Wi-Fi ve Bluetooth kapatma surelerinden 0 Dk kaldirildi; secenekler 1/2/3/4/5 Dk ve Surekli olarak guncellendi (eski 0 degeri otomatik 1 Dk olur).
 ESP32 v1.2 (Build 27) - Sistem ayarlarina bagimsiz Bluetooth kapatma suresi (0/1/2/3/4/5 Dk / Surekli) eklendi; Wi-Fi gecikmesine 4 Dk secenegi eklendi. Iki zamanlayici da bagimsiz calisir.
 ESP32 v1.2 (Build 26) + Telefon v1.1 (Build 95) + Saat v1.1 (Build 10) - Bluetooth uzerinden Wi-Fi Ac/Kapat (WIFI_ON/WIFI_OFF) ve Hotspot Bagla (SETWIFI) her uc platforma eklendi.
