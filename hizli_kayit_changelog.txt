@@ -1,1 +1,1 @@
-Dinle/Sil butonlari duzeltildi. Kayit ismi once saat sonra tarih (gerekirse saniye) formatina alindi.
+Kayitlarda toplu secim (basili tutma veya Toplu Sec butonu), tumunu secme ve toplu silme eklendi.
