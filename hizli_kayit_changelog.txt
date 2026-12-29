@@ -1,1 +1,1 @@
-﻿v1.1 (Build 7) - Telefona aktarim durumu raporlama (/hizli_kayit_status) ve hata bildirimi eklendi.
+Dinle/Sil butonlari duzeltildi. Kayit ismi once saat sonra tarih (gerekirse saniye) formatina alindi.

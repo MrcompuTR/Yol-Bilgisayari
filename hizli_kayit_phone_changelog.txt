@@ -1,1 +1,1 @@
-﻿v1.1 (Build 4) - Ayni kanalda cift okuma (InputStream cakismasi) kilitle duzeltildi ve canli saat senkronizasyon durum mesaji eklendi.
+Saat uygulamasi ile senkron surum guncellemesi (Build 5).
