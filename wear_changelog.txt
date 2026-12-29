@@ -1,1 +1,1 @@
-﻿v1.1 (Build 9) - 'Ekran Acik: Kapali/Acik' anahtari eklendi (varsayilan kapali, pil dostu). Ekran uyudugunda BLE baglantisi acik tutulur, kol kaldirilinca veriler aninda hazir olur.
+﻿v1.1 (Build 10) - BLE uzerinden Wi-Fi Kapat (WIFI_OFF) ve Hotspot Bagla (SETWIFI|ssid|pass, son ag hatirlamali) eklendi.

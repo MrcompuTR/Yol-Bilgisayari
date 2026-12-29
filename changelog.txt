@@ -1,1 +1,1 @@
-﻿ESP32 v1.2 (Build 25) - Vites algilama Golf 4 1.6 8V (AKL / DUU-DLP) oran bantlarina gore guncellendi; debriyaj/bos (N) tespiti ve 2 okumalik kararlılik (debounce) filtresi eklendi.
+﻿ESP32 v1.2 (Build 26) + Telefon v1.1 (Build 95) + Saat v1.1 (Build 10) - Bluetooth uzerinden Wi-Fi Ac/Kapat (WIFI_ON/WIFI_OFF) ve Hotspot Bagla (SETWIFI) her uc platforma eklendi.
