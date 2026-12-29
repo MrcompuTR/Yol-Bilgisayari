@@ -1,1 +1,1 @@
-﻿v1.1 (Build 3) - Kayit kartlarinda konum bilgisi gosterilir; uzerine tiklayinca Google Haritalar navigasyonu acilir.
+﻿v1.1 (Build 4) - Ayni kanalda cift okuma (InputStream cakismasi) kilitle duzeltildi ve canli saat senkronizasyon durum mesaji eklendi.
