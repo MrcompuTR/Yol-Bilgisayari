@@ -1,1 +1,0 @@
-Kayitlarda toplu secim (basili tutma veya Toplu Sec butonu), tumunu secme ve toplu silme eklendi.
