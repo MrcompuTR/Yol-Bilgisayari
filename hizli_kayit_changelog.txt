@@ -1,1 +1,1 @@
-﻿v1.1 (Build 5) - Ses kaydinin alindigi konum (.json) otomatik kaydedilir, telefonla Bluetooth uzerinden senkronize edilir ve tiklayinca Google Haritalar'da acilir.
+﻿v1.1 (Build 6) - OTA indirme ve kurulum ekranina geciste ekran kapanmasini onlemek icin FLAG_KEEP_SCREEN_ON ve WakeLock eklendi.

@@ -1,1 +1,1 @@
-﻿v1.1 (Build 10) - BLE uzerinden Wi-Fi Kapat (WIFI_OFF) ve Hotspot Bagla (SETWIFI|ssid|pass, son ag hatirlamali) eklendi.
+﻿v1.1 (Build 11) - OTA indirme ve kurulum ekranina geciste ekran kapanmasini onlemek icin FLAG_KEEP_SCREEN_ON ve WakeLock eklendi.
