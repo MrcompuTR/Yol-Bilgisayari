@@ -1,1 +1,1 @@
-﻿ESP32 v1.2 (Build 26) + Telefon v1.1 (Build 95) + Saat v1.1 (Build 10) - Bluetooth uzerinden Wi-Fi Ac/Kapat (WIFI_ON/WIFI_OFF) ve Hotspot Bagla (SETWIFI) her uc platforma eklendi.
+﻿ESP32 v1.2 (Build 27) - Sistem ayarlarina bagimsiz Bluetooth kapatma suresi (0/1/2/3/4/5 Dk / Surekli) eklendi; Wi-Fi gecikmesine 4 Dk secenegi eklendi. Iki zamanlayici da bagimsiz calisir.
