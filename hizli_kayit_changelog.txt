@@ -1,1 +1,1 @@
-﻿v1.1 (Build 3) - Bluetooth (Wearable Data Layer) uzerinden telefona otomatik ses kaydi senkronizasyonu eklendi.
+﻿v1.1 (Build 4) - Saat->telefon Bluetooth kayit aktarimi OutputStream + forceResend ile guclendirildi.
