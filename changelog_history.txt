@@ -1,4 +1,5 @@
-﻿ESP32 v1.2 (Build 24) + Wear OS v1.1 (Build 6) - Saat adi 'Yol Bilgisayari' yapildi. BLE GATT JSON icine rng (menzil) ve eh (motor saati) eklendi; saat bu verileri telefonsuz dogrudan ESP32'den okur. Muayene/Sigorta/Bakim saatte elle girilebilir.
+﻿ESP32 v1.2 (Build 25) - Vites algilama Golf 4 1.6 8V (AKL / DUU-DLP) oran bantlarina gore guncellendi; debriyaj/bos (N) tespiti ve 2 okumalik kararlılik (debounce) filtresi eklendi.
+ESP32 v1.2 (Build 24) + Wear OS v1.1 (Build 6) - Saat adi 'Yol Bilgisayari' yapildi. BLE GATT JSON icine rng (menzil) ve eh (motor saati) eklendi; saat bu verileri telefonsuz dogrudan ESP32'den okur. Muayene/Sigorta/Bakim saatte elle girilebilir.
 Android v1.1 (Build 94) + Wear OS v1.1 (Build 5) - Telefondan Galaxy Watch 7'ye Wear Data Layer otomatik senkronizasyon eklendi (Muayene, Sigorta, Bakim, Kalan Menzil, Motor Saati artik elle degil otomatik esitlenir).
 v1.1 (Build 93) - BLE komut durum temizligi duzeltildi (ardisik komutlarda kilitlenme ve durum mesaji ezilmesi giderildi). Trip 1/2, Yeniden Baslat ve Wi-Fi/Hotspot kaydi icin uygulama temasiyla uyumlu onay menusu eklendi.
 ESP32 v1.2 (Build 23) - BLE Trip 1/2 sifirlama komutlarina anlik TFT yenileme (lastTripDisplay=-1), ekran bildirimi ve anlik BLE beacon guncellemesi eklendi.
@@ -691,6 +692,7 @@ v1.1 Build 95 (27.12.2026)
 
 [Build 44] - 2026-12-13
 - Kullanım Kılavuzu tüm menü ve özellikleri kapsayacak şekilde detaylı ve sade dille güncellendi.
+
 
 
 

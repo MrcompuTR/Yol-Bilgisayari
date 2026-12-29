@@ -1,1 +1,1 @@
-﻿ESP32 v1.2 (Build 24) + Wear OS v1.1 (Build 6) - Saat adi 'Yol Bilgisayari' yapildi. BLE GATT JSON icine rng (menzil) ve eh (motor saati) eklendi; saat bu verileri telefonsuz dogrudan ESP32'den okur. Muayene/Sigorta/Bakim saatte elle girilebilir.
+﻿ESP32 v1.2 (Build 25) - Vites algilama Golf 4 1.6 8V (AKL / DUU-DLP) oran bantlarina gore guncellendi; debriyaj/bos (N) tespiti ve 2 okumalik kararlılik (debounce) filtresi eklendi.
