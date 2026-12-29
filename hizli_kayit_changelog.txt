@@ -1,1 +1,1 @@
-﻿v1.1 (Build 4) - Saat->telefon Bluetooth kayit aktarimi OutputStream + forceResend ile guclendirildi.
+﻿v1.1 (Build 5) - Ses kaydinin alindigi konum (.json) otomatik kaydedilir, telefonla Bluetooth uzerinden senkronize edilir ve tiklayinca Google Haritalar'da acilir.
