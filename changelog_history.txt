@@ -1,3 +1,4 @@
+Telefon v1.3 (Build 3) - Tarih secimi takvim ikonundaki cift ters cevirme (color-scheme:dark + invert(1)) kaldirildi; ikon koyu temada beyaz gorunecek.
 Telefon v1.3 (Build 2) - Tarih secimi takvim ikonunun koyu temada gorunmeme sorunu duzeltildi (color-scheme:dark + invert/brightness).
 Telefon v1.3 (Build 1) - Surum v1.3 Build 1 olarak guncellendi (Build 99 sinir kurali aktif). Guncelleme kontrolu HTTPS baglanti guvenilirligi duzeltildi.
 Telefon v1.2 (Build 1) - Build gosterimi 99 sinirina gore duzeltildi (v1.1 Build 99 -> v1.2 Build 1). Guncelleme kontrolunde 'Sunucuya ulasilamadi' hatasi duzeltildi.
