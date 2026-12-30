@@ -1,3 +1,4 @@
+Telefon v1.1 (Build 98) + Saat v1.1 (Build 15) - Bluetooth MAC kilidi her iki uygulamada varsayilan olarak isaretli (acik) yapildi ve altina detayli aciklama eklendi.
 v1.1 (Build 97) - Guncelleme kontrol hatasi (UTF-8 BOM NumberFormatException) duzeltildi; tum surum dosyalari BOM'suz UTF-8 olarak guncellendi.
 ESP32 v1.2 (Build 29) + Telefon v1.1 (Build 96) + Saat v1.1 (Build 12) - Tum BLE komutlari (REBOOT, SETWIFI, WIFI_ON/OFF, RESET_T1/T2) 6 haneli PIN (AUTH|PIN|CMD) + 5 hatali denemede 30 sn kilit + cihaz MAC kilidi ile korundu.
 ESP32 v1.2 (Build 28) - Wi-Fi ve Bluetooth kapatma surelerinden 0 Dk kaldirildi; secenekler 1/2/3/4/5 Dk ve Surekli olarak guncellendi (eski 0 degeri otomatik 1 Dk olur).

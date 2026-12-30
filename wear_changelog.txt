@@ -1,1 +1,1 @@
-v1.1 (Build 14) - Parki Simdi Kaydet butonuna onay penceresi eklendi; OTA indirme/kurulum bitene kadar ekranin kapanmasi engellendi.
+v1.1 (Build 15) - Bluetooth MAC kilidi varsayilan acik yapildi ve altina detayli aciklama eklendi.
