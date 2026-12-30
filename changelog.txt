@@ -1,1 +1,1 @@
-Telefon v1.1 (Build 99) - Arka planda 30 sn aralikli BLE tarama + 'Aracla baglanildi' bildirimi eklendi; Bluetooth/Aracim ekranindayken Hotspot/Wi-Fi acildiginda web arayuzu otomatik acilir.
+ESP32 v1.2 (Build 31) - 8 sn dokunmatik tus ile 'Yeniden Baslat?' onay ekraninin acilmamasi (actionState 5/6) duzeltildi. Dusuk aku Wi-Fi kapatma korumasi ilk 10 sn geciktirildi ve voltaj alt sinirin (lowBatThresholdVolt) uzerine ciktiginda Wi-Fi'yi otomatik geri acacak sekilde guncellendi.
