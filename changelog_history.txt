@@ -1,3 +1,4 @@
+Telefon v1.1 (Build 99) - Arka planda 30 sn aralikli BLE tarama + 'Aracla baglanildi' bildirimi eklendi; Bluetooth/Aracim ekranindayken Hotspot/Wi-Fi acildiginda web arayuzu otomatik acilir.
 ESP32 v1.2 (Build 30) - Wi-Fi ve Bluetooth kapatma surelerine 'Kontakla birlikte kapatilsin' secenegi eklendi (secenekler: Kontakla birlikte, 1-5 Dk, Surekli).
 Telefon v1.1 (Build 98) + Saat v1.1 (Build 15) - Bluetooth MAC kilidi her iki uygulamada varsayilan olarak isaretli (acik) yapildi ve altina detayli aciklama eklendi.
 v1.1 (Build 97) - Guncelleme kontrol hatasi (UTF-8 BOM NumberFormatException) duzeltildi; tum surum dosyalari BOM'suz UTF-8 olarak guncellendi.
