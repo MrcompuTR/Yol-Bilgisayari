@@ -1,1 +1,1 @@
-ESP32 v1.2 (Build 31) - 8 sn dokunmatik tus ile 'Yeniden Baslat?' onay ekraninin acilmamasi (actionState 5/6) duzeltildi. Dusuk aku Wi-Fi kapatma korumasi ilk 10 sn geciktirildi ve voltaj alt sinirin (lowBatThresholdVolt) uzerine ciktiginda Wi-Fi'yi otomatik geri acacak sekilde guncellendi.
+Telefon v1.2 (Build 100) - Guncelleme kontrolunde 'Sunucuya ulasilamadi' hatasi duzeltildi (activeNetwork onceligi, tum internet aglariyla yedek deneme, no-cache ve artirilmis zaman asimi).
