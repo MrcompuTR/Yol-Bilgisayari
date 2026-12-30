@@ -1,1 +1,1 @@
-Telefon v1.2 (Build 100) - Guncelleme kontrolunde 'Sunucuya ulasilamadi' hatasi duzeltildi (activeNetwork onceligi, tum internet aglariyla yedek deneme, no-cache ve artirilmis zaman asimi).
+Telefon v1.2 (Build 1) - Build gosterimi 99 sinirina gore duzeltildi (v1.1 Build 99 -> v1.2 Build 1). Guncelleme kontrolunde 'Sunucuya ulasilamadi' hatasi duzeltildi.
