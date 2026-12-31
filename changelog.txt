@@ -1,1 +1,1 @@
-ESP32 v1.2 (Build 32) + Telefon v1.3 (Build 4) - Dusuk aku Wi-Fi koruma/acma karari dogrudan fiziksel ADC pinine (adcPinVoltage) tasindi; motor calistiginda (klineRpm > 400) Wi-Fi otomatik geri acilir. Arka plan BLE baglantisinda otomatik GPS rota kaydi baslarsa bildirim gonderilir.
+ESP32 v1.2 (Build 33) - Dusuk aku korumasi Wi-Fi kapattiginda w_flag kalici kapatilmayacak sekilde duzeltildi. Fiziksel ADC pin olcumu (10.4V esigi) sistem ayarlarinda kalibrasyon kutusunun ustunde gosteriliyor; 10.4V uzerine cikinca Wi-Fi otomatik geri aciliyor.
