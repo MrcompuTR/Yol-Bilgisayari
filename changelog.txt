@@ -1,1 +1,1 @@
-Telefon v1.3 (Build 5) - Tum Golf 4 ECU uniteleri icin cevrimdisi Turkce ariza kodu kutuphanesi (olasi nedenler, cozumler, surus etkisi, kisa vade riskler) Aracim -> Taramalar sekmesine eklendi.
+Telefon v1.3 (Build 6) - ESP32 ana ekran/tarama bolumlerinde gorunen ariza kodlarinin altina otomatik Turkce aciklama kartlari (nedenler, cozumler, surus etkisi, kisa vade risk) eklendi.
