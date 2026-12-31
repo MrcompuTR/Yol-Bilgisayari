@@ -1,1 +1,1 @@
-Telefon v1.3 (Build 3) - Tarih secimi takvim ikonundaki cift ters cevirme (color-scheme:dark + invert(1)) kaldirildi; ikon koyu temada beyaz gorunecek.
+ESP32 v1.2 (Build 32) + Telefon v1.3 (Build 4) - Dusuk aku Wi-Fi koruma/acma karari dogrudan fiziksel ADC pinine (adcPinVoltage) tasindi; motor calistiginda (klineRpm > 400) Wi-Fi otomatik geri acilir. Arka plan BLE baglantisinda otomatik GPS rota kaydi baslarsa bildirim gonderilir.
