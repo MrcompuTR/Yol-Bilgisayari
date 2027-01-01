@@ -1,1 +1,1 @@
-Telefon v1.3 (Build 15) - GitHub APK indirmesine no-cache / no-store / Accept-Encoding:identity basliklari eklendi (yukleme sonrasi onbellege takilmadan aninda indirilebilir).
+Saat v1.1 (Build 16) - Yeni zumrut yesili uygulama ikonu Galaxy Watch saat uygulamasina da uyarlandi.
