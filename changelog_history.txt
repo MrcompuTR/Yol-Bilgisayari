@@ -1,3 +1,4 @@
+Telefon v1.3 (Build 17) - Bluetooth canli veri donma sorunu duzeltildi (CALLBACK_TYPE_ALL_MATCHES + 3.5 sn veri kesilirse tarama yenileme).
 ESP32 v1.2 (Build 35) + Telefon v1.3 (Build 16) - Kullanici Wi-Fi'yi elle kapatmadiysa motor calistiginda (>=13V/RPM>400) veya 10.4V ustunde Wi-Fi otomatik acilir; arka plan BLE taramasi 25 sn'de bir restartScan() ile yenilenir.
 Saat v1.1 (Build 18) - GitHub guncelleme indirmesine no-cache/no-store basliklari ve guncelleme notlari (wear_changelog.txt) eklendi.
 Saat v1.1 (Build 17) - Wear AndroidManifest ikonu @drawable/ic_launcher (zumrut yesili) olarak duzeltildi.
