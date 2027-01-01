@@ -1,3 +1,4 @@
+Telefon v1.3 (Build 15) - GitHub APK indirmesine no-cache / no-store / Accept-Encoding:identity basliklari eklendi (yukleme sonrasi onbellege takilmadan aninda indirilebilir).
 Telefon v1.3 (Build 14) - Cevrimdisi Surus Gunlugu sayfasindan OFFLINE_SCRIPT enjeksiyonu tamamen kaldirilarak sayfa altindaki ham script metni sorunu kesin cozuldu.
 Telefon v1.3 (Build 13) - Cevrimdisi Surus Gunlugu altindaki kapanmamis script metni kalintisi temizlendi.
 Telefon v1.3 (Build 12) - Cevrimdisi Surus Gunlugu sayfasi ESP32 /gunluk_kaydi ile 1:1 birebir ayni olacak sekilde EspOfflineLogsBuilder ile yenilendi; ustte yalnizca cevrimdisi bilgilendirme seridi yer alir.
