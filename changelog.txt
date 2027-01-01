@@ -1,1 +1,1 @@
-Telefon v1.3 (Build 17) - Bluetooth canli veri donma sorunu duzeltildi (CALLBACK_TYPE_ALL_MATCHES + 3.5 sn veri kesilirse tarama yenileme).
+Telefon v1.3 (Build 18) - Aylik yakit gideri ve litre hesabi artik alinan yakit fislerinden degil, bu ay yapilan suruslerde sarf edilen yakit (KM x L/100km ve aktif yakit turu maliyeti) uzerinden hesaplanir.
