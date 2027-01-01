@@ -1,1 +1,4 @@
-v1.1 (Build 15) - Bluetooth MAC kilidi varsayilan acik yapildi ve altina detayli aciklama eklendi.
+Saat v1.1 (Build 18):
+- GitHub guncelleme indirmesine no-cache / no-store onbellek atlama basliklari eklendi.
+- Yeni zumrut yesili uygulama ikonu eklendi.
+- Guncelleme notlari (wear_changelog.txt) artik her surumde guncelleniyor.

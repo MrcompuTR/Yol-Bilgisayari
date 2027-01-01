@@ -1,1 +1,1 @@
-Saat v1.1 (Build 17) - Wear AndroidManifest ikonu @drawable/ic_launcher (zumrut yesili) olarak duzeltildi.
+Saat v1.1 (Build 18) - GitHub guncelleme indirmesine no-cache/no-store basliklari ve guncelleme notlari (wear_changelog.txt) eklendi.
