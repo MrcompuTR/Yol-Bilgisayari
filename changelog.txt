@@ -1,1 +1,1 @@
-Telefon v1.3 (Build 12) - Cevrimdisi Surus Gunlugu sayfasi ESP32 /gunluk_kaydi ile 1:1 birebir ayni olacak sekilde EspOfflineLogsBuilder ile yenilendi; ustte yalnizca cevrimdisi bilgilendirme seridi yer alir.
+Telefon v1.3 (Build 13) - Cevrimdisi Surus Gunlugu altindaki kapanmamis script metni kalintisi temizlendi.
