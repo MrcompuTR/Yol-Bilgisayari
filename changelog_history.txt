@@ -1,3 +1,4 @@
+Telefon v1.3 (Build 8) - Yeni zumrut yesili uygulama ikonu eklendi. GPS kayit baslangic bildirimi, arka plan 30sn BLE tarama devamlıligi, guncelleme penceresi surum adi ve widget bakim KM hesabi duzeltildi.
 Telefon v1.3 (Build 6) - ESP32 ana ekran/tarama bolumlerinde gorunen ariza kodlarinin altina otomatik Turkce aciklama kartlari (nedenler, cozumler, surus etkisi, kisa vade risk) eklendi.
 Telefon v1.3 (Build 5) - Tum Golf 4 ECU uniteleri icin cevrimdisi Turkce ariza kodu kutuphanesi (olasi nedenler, cozumler, surus etkisi, kisa vade riskler) Aracim -> Taramalar sekmesine eklendi.
 ESP32 v1.2 (Build 34) - Voltaj Kalibrasyonu ve Dusuk Aku Korumasi 'i' bilgi butonlari yeni fiziksel ADC pin / 10.4V Wi-Fi acma-kapama mantigina gore guncellendi.
