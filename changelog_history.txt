@@ -1,3 +1,4 @@
+Saat v1.1 (Build 17) - Wear AndroidManifest ikonu @drawable/ic_launcher (zumrut yesili) olarak duzeltildi.
 Saat v1.1 (Build 16) - Yeni zumrut yesili uygulama ikonu Galaxy Watch saat uygulamasina da uyarlandi.
 Telefon v1.3 (Build 15) - GitHub APK indirmesine no-cache / no-store / Accept-Encoding:identity basliklari eklendi (yukleme sonrasi onbellege takilmadan aninda indirilebilir).
 Telefon v1.3 (Build 14) - Cevrimdisi Surus Gunlugu sayfasindan OFFLINE_SCRIPT enjeksiyonu tamamen kaldirilarak sayfa altindaki ham script metni sorunu kesin cozuldu.

@@ -1,1 +1,1 @@
-Saat v1.1 (Build 16) - Yeni zumrut yesili uygulama ikonu Galaxy Watch saat uygulamasina da uyarlandi.
+Saat v1.1 (Build 17) - Wear AndroidManifest ikonu @drawable/ic_launcher (zumrut yesili) olarak duzeltildi.
