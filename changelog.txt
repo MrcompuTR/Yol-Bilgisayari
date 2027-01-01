@@ -1,1 +1,1 @@
-Telefon v1.3 (Build 10) - Cevrimdisi Surus Gunlugu sayfasindaki beyaz ekran/tema bozulmasi duzeltildi.
+Telefon v1.3 (Build 11) - Cevrimdisi Surus Gunlugu sayfasinin ESP32 ile birebir gorunmesi icin eksik CSS/body enjeksiyonu duzeltildi.

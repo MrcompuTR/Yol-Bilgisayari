@@ -1,3 +1,4 @@
+Telefon v1.3 (Build 11) - Cevrimdisi Surus Gunlugu sayfasinin ESP32 ile birebir gorunmesi icin eksik CSS/body enjeksiyonu duzeltildi.
 Telefon v1.3 (Build 10) - Cevrimdisi Surus Gunlugu sayfasindaki beyaz ekran/tema bozulmasi duzeltildi.
 Telefon v1.3 (Build 9) - Yeni zumrut yesili uygulama ikonu ve denetim duzeltmeleri (GPS kayit bildirimi, BLE periyodik tarama, guncelleme surum adi, widget bakim KM hesabi).
 Telefon v1.3 (Build 8) - Yeni zumrut yesili uygulama ikonu eklendi. GPS kayit baslangic bildirimi, arka plan 30sn BLE tarama devamlıligi, guncelleme penceresi surum adi ve widget bakim KM hesabi duzeltildi.
