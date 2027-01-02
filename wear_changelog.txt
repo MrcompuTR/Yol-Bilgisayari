@@ -1,4 +1,2 @@
-Saat v1.1 (Build 18):
-- GitHub guncelleme indirmesine no-cache / no-store onbellek atlama basliklari eklendi.
-- Yeni zumrut yesili uygulama ikonu eklendi.
-- Guncelleme notlari (wear_changelog.txt) artik her surumde guncelleniyor.
+Saat v1.1 (Build 19):
+- Bluetooth baglantisinda ESP32'ye otomatik saat ve tarih guncelleme (SETTIME|epoch) eklendi.
