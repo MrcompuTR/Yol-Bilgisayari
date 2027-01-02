@@ -1,1 +1,1 @@
-ESP32 v1.2 (Build 37) - Canli Olcum Bloklari (/canli_veriler) sayfasina Motor ECU hararet + 10 sn'de bir okunan Kadran (0x17) hararet karsilastirmasi ve >=10C farkta sensor hata uyarisi eklendi.
+Telefon v1.3 (Build 22) - GpsTrackManager tekil (singleton) yapilarak her surusun iki kez kaydedilmesi sorunu duzeltildi.
