@@ -1,3 +1,4 @@
+Telefon v1.3 (Build 25) - Widget'ta Aylik Harcama -> Ortalama Yakit (L/100km), Aylik Yakit -> Aylik Yakit Gideri (TL) olarak guncellendi; hesaplama ESP32 surus gunlugu CSV kayitlarindan yapiliyor.
 Telefon v1.3 (Build 24) - GPS rota kaydi sonlandiginda kullaniciya 'GPS rota kaydi sonlandi' bildirimi gonderilir.
 Telefon v1.3 (Build 23) - GPS kaydi artik hem BLE hem Wi-Fi ayri takip edilerek yalnizca ikisi de koptugunda (arac gercekten park edildiginde) sonlandiriliyor.
 Telefon v1.3 (Build 22) - GpsTrackManager tekil (singleton) yapilarak her surusun iki kez kaydedilmesi sorunu duzeltildi.
