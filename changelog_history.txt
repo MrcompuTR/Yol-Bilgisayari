@@ -1,3 +1,4 @@
+ESP32 v1.2 (Build 37) - Canli Olcum Bloklari (/canli_veriler) sayfasina Motor ECU hararet + 10 sn'de bir okunan Kadran (0x17) hararet karsilastirmasi ve >=10C farkta sensor hata uyarisi eklendi.
 Saat v1.1 (Build 19) - Bluetooth baglantisinda ESP32'ye otomatik saat ve tarih senkronizasyonu (SETTIME|epoch) eklendi.
 ESP32 v1.2 (Build 36) + Telefon v1.3 (Build 21) - Bluetooth baglantisinda otomatik saat ve tarih senkronizasyonu (SETTIME|epoch) eklendi.
 Telefon v1.3 (Build 20) - Cevrimdisi Surus Gunlugunde kayit silme islemi yerel onbellekten calisacak sekilde duzeltildi (Cihaza Ulasilamiyor ekrani engellendi).

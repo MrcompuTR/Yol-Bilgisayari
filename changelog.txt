@@ -1,1 +1,1 @@
-Saat v1.1 (Build 19) - Bluetooth baglantisinda ESP32'ye otomatik saat ve tarih senkronizasyonu (SETTIME|epoch) eklendi.
+ESP32 v1.2 (Build 37) - Canli Olcum Bloklari (/canli_veriler) sayfasina Motor ECU hararet + 10 sn'de bir okunan Kadran (0x17) hararet karsilastirmasi ve >=10C farkta sensor hata uyarisi eklendi.
