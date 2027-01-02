@@ -1,3 +1,4 @@
+Telefon v1.3 (Build 26) - Aracim ilk sayfasindaki Ortalama Yakit ve Aylik Yakit Gideri kartlari widget ile ayni getCurrentMonthFuelSummary() kaynagina baglandi.
 ESP32 v1.2 (Build 38) - Fiziksel ADC pin voltaj kontrolu acilista 10 sn yerine 1.5 sn sonra (anlik) karar verecek sekilde guncellendi.
 Telefon v1.3 (Build 25) - Widget'ta Aylik Harcama -> Ortalama Yakit (L/100km), Aylik Yakit -> Aylik Yakit Gideri (TL) olarak guncellendi; hesaplama ESP32 surus gunlugu CSV kayitlarindan yapiliyor.
 Telefon v1.3 (Build 24) - GPS rota kaydi sonlandiginda kullaniciya 'GPS rota kaydi sonlandi' bildirimi gonderilir.

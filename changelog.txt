@@ -1,1 +1,1 @@
-ESP32 v1.2 (Build 38) - Fiziksel ADC pin voltaj kontrolu acilista 10 sn yerine 1.5 sn sonra (anlik) karar verecek sekilde guncellendi.
+Telefon v1.3 (Build 26) - Aracim ilk sayfasindaki Ortalama Yakit ve Aylik Yakit Gideri kartlari widget ile ayni getCurrentMonthFuelSummary() kaynagina baglandi.
