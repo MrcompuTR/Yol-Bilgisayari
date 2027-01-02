@@ -1,1 +1,1 @@
-Telefon v1.3 (Build 20) - Cevrimdisi Surus Gunlugunde kayit silme islemi yerel onbellekten calisacak sekilde duzeltildi (Cihaza Ulasilamiyor ekrani engellendi).
+ESP32 v1.2 (Build 36) + Telefon v1.3 (Build 21) - Bluetooth baglantisinda otomatik saat ve tarih senkronizasyonu (SETTIME|epoch) eklendi.
