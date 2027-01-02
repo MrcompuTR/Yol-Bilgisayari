@@ -1,3 +1,4 @@
+Telefon v1.3 (Build 23) - GPS kaydi artik hem BLE hem Wi-Fi ayri takip edilerek yalnizca ikisi de koptugunda (arac gercekten park edildiginde) sonlandiriliyor.
 Telefon v1.3 (Build 22) - GpsTrackManager tekil (singleton) yapilarak her surusun iki kez kaydedilmesi sorunu duzeltildi.
 ESP32 v1.2 (Build 37) - Canli Olcum Bloklari (/canli_veriler) sayfasina Motor ECU hararet + 10 sn'de bir okunan Kadran (0x17) hararet karsilastirmasi ve >=10C farkta sensor hata uyarisi eklendi.
 Saat v1.1 (Build 19) - Bluetooth baglantisinda ESP32'ye otomatik saat ve tarih senkronizasyonu (SETTIME|epoch) eklendi.

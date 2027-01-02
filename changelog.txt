@@ -1,1 +1,1 @@
-Telefon v1.3 (Build 22) - GpsTrackManager tekil (singleton) yapilarak her surusun iki kez kaydedilmesi sorunu duzeltildi.
+Telefon v1.3 (Build 23) - GPS kaydi artik hem BLE hem Wi-Fi ayri takip edilerek yalnizca ikisi de koptugunda (arac gercekten park edildiginde) sonlandiriliyor.
