@@ -1,1 +1,1 @@
-Telefon v1.3 (Build 18) - Aylik yakit gideri ve litre hesabi artik alinan yakit fislerinden degil, bu ay yapilan suruslerde sarf edilen yakit (KM x L/100km ve aktif yakit turu maliyeti) uzerinden hesaplanir.
+Telefon v1.3 (Build 19) - Cevrimdisi Surus Gunlugu sayfa gecislerinde (Sayfa 2+) http://localhost yerine tamamen yerel file:///android_asset/ ve cevrimdisi sayfalama kullanilarak reklam engelleyici (AdAway) beyaz sayfa sorunu cozuldu.
